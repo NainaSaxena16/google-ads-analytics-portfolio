@@ -4,7 +4,7 @@ Every week someone calls an agency and has to know three things: where more budg
 
 > **All data is synthetic.** Agencies, accounts and numbers are invented by a script. The practices are general public advice and the weights are my own choice. No employer or client data is used.
 
-**[Open the dashboard in Data Studio](https://datastudio.google.com/reporting/2db818e3-5bc2-419b-b8b9-030ff3d7f48a)** (Data Studio is the new name of Looker Studio). The live report is private, and access is given on request. The picture below shows one page.
+**[Open the dashboard in Data Studio](https://datastudio.google.com/reporting/2db818e3-5bc2-419b-b8b9-030ff3d7f48a)** (Data Studio is the new name of Looker Studio). Anyone can view it, no sign-in needed. The picture below shows one page.
 
 ![The executive summary page in Data Studio](screenshot-data-studio.jpg)
 
