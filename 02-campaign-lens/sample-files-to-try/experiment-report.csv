@@ -1,0 +1,9 @@
+Experiment,Arm,Days,Split,Cost,Impr.,Clicks,Conversions,Conv. value
+"Target CPA instead of Maximize clicks",Original,42,50%,71500,61200,3110,118,0
+"Target CPA instead of Maximize clicks",Experiment,42,50%,69800,58800,2790,171,0
+"New landing page for sofas",Original,16,50%,38700,24100,1290,27,378000
+"New landing page for sofas",Experiment,16,50%,39200,23900,1310,36,497000
+"Broad match with smart bidding",Original,35,50%,60400,44800,2240,104,312000
+"Broad match with smart bidding",Experiment,35,50%,74100,71200,3390,67,193000
+"Headline with price, against headline with delivery time",Original,56,50%,836000,702000,38100,2612,0
+"Headline with price, against headline with delivery time",Experiment,56,50%,839000,699500,38300,2598,0
