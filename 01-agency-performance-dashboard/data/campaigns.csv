@@ -1,0 +1,145 @@
+campaign_id,agency,division,account,product,weekly_spend
+C001,Agency A,Division A1,Account 01,Search,207583
+C002,Agency A,Division A1,Account 01,AI Max,54009
+C003,Agency A,Division A1,Account 01,Demand Gen,73132
+C004,Agency A,Division A1,Account 01,Performance Max,191039
+C005,Agency A,Division A1,Account 01,App,95754
+C006,Agency A,Division A1,Account 01,CMN,63949
+C007,Agency A,Division A1,Account 02,Search,759532
+C008,Agency A,Division A1,Account 02,AI Max,330916
+C009,Agency A,Division A1,Account 02,Demand Gen,209078
+C010,Agency A,Division A1,Account 02,Performance Max,492916
+C011,Agency A,Division A1,Account 02,App,376946
+C012,Agency A,Division A1,Account 02,CMN,250785
+C013,Agency A,Division A2,Account 03,Search,410286
+C014,Agency A,Division A2,Account 03,AI Max,132254
+C015,Agency A,Division A2,Account 03,Demand Gen,223189
+C016,Agency A,Division A2,Account 03,Performance Max,292466
+C017,Agency A,Division A2,Account 03,App,235525
+C018,Agency A,Division A2,Account 03,CMN,172147
+C019,Agency A,Division A2,Account 04,Search,529388
+C020,Agency A,Division A2,Account 04,AI Max,205861
+C021,Agency A,Division A2,Account 04,Demand Gen,336659
+C022,Agency A,Division A2,Account 04,Performance Max,381252
+C023,Agency A,Division A2,Account 04,App,218125
+C024,Agency A,Division A2,Account 04,CMN,204884
+C025,Agency A,Division A3,Account 05,Search,534959
+C026,Agency A,Division A3,Account 05,AI Max,269622
+C027,Agency A,Division A3,Account 05,Demand Gen,287137
+C028,Agency A,Division A3,Account 05,Performance Max,670450
+C029,Agency A,Division A3,Account 05,App,245146
+C030,Agency A,Division A3,Account 05,CMN,116336
+C031,Agency A,Division A3,Account 06,Search,196588
+C032,Agency A,Division A3,Account 06,AI Max,109756
+C033,Agency A,Division A3,Account 06,Demand Gen,112611
+C034,Agency A,Division A3,Account 06,Performance Max,338701
+C035,Agency A,Division A3,Account 06,App,120327
+C036,Agency A,Division A3,Account 06,CMN,98605
+C037,Agency B,Division B1,Account 07,Search,339098
+C038,Agency B,Division B1,Account 07,AI Max,231006
+C039,Agency B,Division B1,Account 07,Demand Gen,267477
+C040,Agency B,Division B1,Account 07,Performance Max,455626
+C041,Agency B,Division B1,Account 07,App,229902
+C042,Agency B,Division B1,Account 07,CMN,156333
+C043,Agency B,Division B1,Account 08,Search,801721
+C044,Agency B,Division B1,Account 08,AI Max,374483
+C045,Agency B,Division B1,Account 08,Demand Gen,466846
+C046,Agency B,Division B1,Account 08,Performance Max,532611
+C047,Agency B,Division B1,Account 08,App,383348
+C048,Agency B,Division B1,Account 08,CMN,279659
+C049,Agency B,Division B2,Account 09,Search,377794
+C050,Agency B,Division B2,Account 09,AI Max,241860
+C051,Agency B,Division B2,Account 09,Demand Gen,166017
+C052,Agency B,Division B2,Account 09,Performance Max,301027
+C053,Agency B,Division B2,Account 09,App,218220
+C054,Agency B,Division B2,Account 09,CMN,137840
+C055,Agency B,Division B2,Account 10,Search,636098
+C056,Agency B,Division B2,Account 10,AI Max,199375
+C057,Agency B,Division B2,Account 10,Demand Gen,326689
+C058,Agency B,Division B2,Account 10,Performance Max,616644
+C059,Agency B,Division B2,Account 10,App,250504
+C060,Agency B,Division B2,Account 10,CMN,167113
+C061,Agency B,Division B3,Account 11,Search,539723
+C062,Agency B,Division B3,Account 11,AI Max,211826
+C063,Agency B,Division B3,Account 11,Demand Gen,176961
+C064,Agency B,Division B3,Account 11,Performance Max,499008
+C065,Agency B,Division B3,Account 11,App,246202
+C066,Agency B,Division B3,Account 11,CMN,159748
+C067,Agency B,Division B3,Account 12,Search,517902
+C068,Agency B,Division B3,Account 12,AI Max,293863
+C069,Agency B,Division B3,Account 12,Demand Gen,250779
+C070,Agency B,Division B3,Account 12,Performance Max,895681
+C071,Agency B,Division B3,Account 12,App,310769
+C072,Agency B,Division B3,Account 12,CMN,298629
+C073,Agency C,Division C1,Account 13,Search,956294
+C074,Agency C,Division C1,Account 13,AI Max,366979
+C075,Agency C,Division C1,Account 13,Demand Gen,296688
+C076,Agency C,Division C1,Account 13,Performance Max,502807
+C077,Agency C,Division C1,Account 13,App,220832
+C078,Agency C,Division C1,Account 13,CMN,333161
+C079,Agency C,Division C1,Account 14,Search,373013
+C080,Agency C,Division C1,Account 14,AI Max,120469
+C081,Agency C,Division C1,Account 14,Demand Gen,82614
+C082,Agency C,Division C1,Account 14,Performance Max,178833
+C083,Agency C,Division C1,Account 14,App,103414
+C084,Agency C,Division C1,Account 14,CMN,83557
+C085,Agency C,Division C2,Account 15,Search,196470
+C086,Agency C,Division C2,Account 15,AI Max,62958
+C087,Agency C,Division C2,Account 15,Demand Gen,157405
+C088,Agency C,Division C2,Account 15,Performance Max,292047
+C089,Agency C,Division C2,Account 15,App,125656
+C090,Agency C,Division C2,Account 15,CMN,78674
+C091,Agency C,Division C2,Account 16,Search,659276
+C092,Agency C,Division C2,Account 16,AI Max,360356
+C093,Agency C,Division C2,Account 16,Demand Gen,474828
+C094,Agency C,Division C2,Account 16,Performance Max,1008855
+C095,Agency C,Division C2,Account 16,App,267178
+C096,Agency C,Division C2,Account 16,CMN,292765
+C097,Agency C,Division C3,Account 17,Search,364807
+C098,Agency C,Division C3,Account 17,AI Max,201395
+C099,Agency C,Division C3,Account 17,Demand Gen,179238
+C100,Agency C,Division C3,Account 17,Performance Max,401568
+C101,Agency C,Division C3,Account 17,App,127725
+C102,Agency C,Division C3,Account 17,CMN,123654
+C103,Agency C,Division C3,Account 18,Search,337539
+C104,Agency C,Division C3,Account 18,AI Max,211986
+C105,Agency C,Division C3,Account 18,Demand Gen,160939
+C106,Agency C,Division C3,Account 18,Performance Max,313046
+C107,Agency C,Division C3,Account 18,App,192594
+C108,Agency C,Division C3,Account 18,CMN,90396
+C109,Agency D,Division D1,Account 19,Search,745541
+C110,Agency D,Division D1,Account 19,AI Max,311399
+C111,Agency D,Division D1,Account 19,Demand Gen,375824
+C112,Agency D,Division D1,Account 19,Performance Max,764709
+C113,Agency D,Division D1,Account 19,App,190697
+C114,Agency D,Division D1,Account 19,CMN,259103
+C115,Agency D,Division D1,Account 20,Search,343712
+C116,Agency D,Division D1,Account 20,AI Max,265214
+C117,Agency D,Division D1,Account 20,Demand Gen,214655
+C118,Agency D,Division D1,Account 20,Performance Max,675218
+C119,Agency D,Division D1,Account 20,App,274552
+C120,Agency D,Division D1,Account 20,CMN,139568
+C121,Agency D,Division D2,Account 21,Search,700821
+C122,Agency D,Division D2,Account 21,AI Max,178758
+C123,Agency D,Division D2,Account 21,Demand Gen,200248
+C124,Agency D,Division D2,Account 21,Performance Max,407527
+C125,Agency D,Division D2,Account 21,App,180953
+C126,Agency D,Division D2,Account 21,CMN,212128
+C127,Agency D,Division D2,Account 22,Search,232323
+C128,Agency D,Division D2,Account 22,AI Max,99957
+C129,Agency D,Division D2,Account 22,Demand Gen,123031
+C130,Agency D,Division D2,Account 22,Performance Max,159424
+C131,Agency D,Division D2,Account 22,App,70608
+C132,Agency D,Division D2,Account 22,CMN,60408
+C133,Agency D,Division D3,Account 23,Search,435851
+C134,Agency D,Division D3,Account 23,AI Max,182814
+C135,Agency D,Division D3,Account 23,Demand Gen,153527
+C136,Agency D,Division D3,Account 23,Performance Max,441078
+C137,Agency D,Division D3,Account 23,App,140606
+C138,Agency D,Division D3,Account 23,CMN,149465
+C139,Agency D,Division D3,Account 24,Search,467231
+C140,Agency D,Division D3,Account 24,AI Max,83474
+C141,Agency D,Division D3,Account 24,Demand Gen,162404
+C142,Agency D,Division D3,Account 24,Performance Max,308566
+C143,Agency D,Division D3,Account 24,App,89955
+C144,Agency D,Division D3,Account 24,CMN,87087

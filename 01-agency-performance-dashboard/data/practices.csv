@@ -1,0 +1,25 @@
+practice_id,product,practice,weight,next_step
+S1,Search,Broad match with Smart Bidding,35,Test broad match in an experiment with Smart Bidding on
+S2,Search,Value-based bidding,30,Send conversion values and test Target ROAS
+S3,Search,Responsive search ads rated Good or better,20,Add more distinct headlines and descriptions
+S4,Search,Sitelinks and callouts and images,15,Add the missing ad assets
+X1,AI Max,Search term matching on,35,Turn it on in an experiment and review search terms weekly
+X2,AI Max,Text customization on,25,Turn it on and check the generated text
+X3,AI Max,Final URL expansion on,20,Turn it on and exclude pages that should not show
+X4,AI Max,Brand controls set,20,Add brand inclusions and exclusions
+D1,Demand Gen,Both image and video assets,30,Add the missing format
+D2,Demand Gen,Enhanced conversions on,25,Set up enhanced conversions
+D3,Demand Gen,Budget large enough to learn,25,Raise the budget or combine small campaigns
+D4,Demand Gen,Lookalike segments used,20,Build a lookalike from the best customer list
+P1,Performance Max,All asset types filled,30,Add the missing text or image or video assets
+P2,Performance Max,Conversion values tracked,30,Send a value with every conversion
+P3,Performance Max,Audience signals added,25,Add customer lists and custom segments as signals
+P4,Performance Max,Brand exclusions reviewed,15,Decide whether brand searches should be excluded
+A1,App,App conversion tracking linked,35,Link Firebase or an app attribution partner
+A2,App,Bidding to in-app actions,30,Move from install bidding to in-app action bidding
+A3,App,All asset types filled,20,Add the missing text or image or video assets
+A4,App,Deep links set up,15,Set up deep links so ads open the right app screen
+C1,CMN,Product feed connected,35,Connect the retailer product feed
+C2,CMN,Sales measured back to ads,30,Link retailer sales data to the campaign
+C3,CMN,Retailer audiences used,20,Add the retailer's shopper audiences
+C4,CMN,Product titles and images complete,15,Fill the missing titles and images in the feed

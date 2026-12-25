@@ -1,0 +1,21 @@
+agency,priority,division,account,campaign_id,product,practice,next_step,agency_score_gain_pp
+Agency A,1,Division A1,Account 02,C007,Search,Broad match with Smart Bidding,Test broad match in an experiment with Smart Bidding on,2.78
+Agency A,2,Division A2,Account 04,C019,Search,Broad match with Smart Bidding,Test broad match in an experiment with Smart Bidding on,1.94
+Agency A,3,Division A1,Account 02,C010,Performance Max,All asset types filled,Add the missing text or image or video assets,1.55
+Agency A,4,Division A1,Account 02,C010,Performance Max,Conversion values tracked,Send a value with every conversion,1.55
+Agency A,5,Division A2,Account 03,C013,Search,Value-based bidding,Send conversion values and test Target ROAS,1.29
+Agency B,1,Division B3,Account 12,C070,Performance Max,Audience signals added,Add customer lists and custom segments as signals,1.78
+Agency B,2,Division B2,Account 10,C058,Performance Max,All asset types filled,Add the missing text or image or video assets,1.47
+Agency B,3,Division B3,Account 12,C067,Search,Broad match with Smart Bidding,Test broad match in an experiment with Smart Bidding on,1.44
+Agency B,4,Division B1,Account 08,C046,Performance Max,Conversion values tracked,Send a value with every conversion,1.27
+Agency B,5,Division B2,Account 10,C058,Performance Max,Audience signals added,Add customer lists and custom segments as signals,1.23
+Agency C,1,Division C1,Account 13,C073,Search,Value-based bidding,Send conversion values and test Target ROAS,2.79
+Agency C,2,Division C1,Account 13,C076,Performance Max,Conversion values tracked,Send a value with every conversion,1.46
+Agency C,3,Division C1,Account 13,C073,Search,Sitelinks and callouts and images,Add the missing ad assets,1.39
+Agency C,4,Division C2,Account 16,C093,Demand Gen,Both image and video assets,Add the missing format,1.38
+Agency C,5,Division C3,Account 17,C097,Search,Broad match with Smart Bidding,Test broad match in an experiment with Smart Bidding on,1.24
+Agency D,1,Division D1,Account 19,C112,Performance Max,Conversion values tracked,Send a value with every conversion,2.32
+Agency D,2,Division D1,Account 20,C118,Performance Max,All asset types filled,Add the missing text or image or video assets,2.05
+Agency D,3,Division D1,Account 20,C118,Performance Max,Audience signals added,Add customer lists and custom segments as signals,1.71
+Agency D,4,Division D3,Account 23,C136,Performance Max,Conversion values tracked,Send a value with every conversion,1.34
+Agency D,5,Division D1,Account 19,C109,Search,Sitelinks and callouts and images,Add the missing ad assets,1.13

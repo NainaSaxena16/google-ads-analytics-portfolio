@@ -1,0 +1,577 @@
+Agency,Division,Account,Customer ID,Campaign ID,Product,Step,Points,In place now,In place last week,In place quarter start,Best agency,Best agency share,Enabled,What to do
+Agency A,Division A1,Account 01,000-555-0101,C001,Search,Broad match with Smart Bidding,35,0,0,0,Agency B,0.83,No,Test broad match in an experiment with Smart Bidding on
+Agency A,Division A1,Account 01,000-555-0101,C001,Search,Value-based bidding,30,0,0,0,Agency B,1.0,No,Send conversion values and test Target ROAS
+Agency A,Division A1,Account 01,000-555-0101,C001,Search,Responsive search ads rated Good or better,20,1,1,1,Agency A,1.0,Yes,
+Agency A,Division A1,Account 01,000-555-0101,C001,Search,Sitelinks and callouts and images,15,1,1,1,Agency A,0.83,Yes,
+Agency A,Division A1,Account 01,000-555-0101,C002,AI Max,Search term matching on,35,1,1,1,Agency A,1.0,Yes,
+Agency A,Division A1,Account 01,000-555-0101,C002,AI Max,Text customization on,25,1,1,0,Agency A,0.83,Yes,
+Agency A,Division A1,Account 01,000-555-0101,C002,AI Max,Final URL expansion on,20,1,1,1,Agency B,0.67,Yes,
+Agency A,Division A1,Account 01,000-555-0101,C002,AI Max,Brand controls set,20,0,0,0,Agency C,0.83,No,Add brand inclusions and exclusions
+Agency A,Division A1,Account 01,000-555-0101,C003,Demand Gen,Both image and video assets,30,1,1,1,Agency B,1.0,Yes,
+Agency A,Division A1,Account 01,000-555-0101,C003,Demand Gen,Enhanced conversions on,25,0,0,0,Agency B,1.0,No,Set up enhanced conversions
+Agency A,Division A1,Account 01,000-555-0101,C003,Demand Gen,Budget large enough to learn,25,1,1,1,Agency A,0.83,Yes,
+Agency A,Division A1,Account 01,000-555-0101,C003,Demand Gen,Lookalike segments used,20,0,0,0,Agency B,0.83,No,Build a lookalike from the best customer list
+Agency A,Division A1,Account 01,000-555-0101,C004,Performance Max,All asset types filled,30,1,1,0,Agency A,0.83,Yes,
+Agency A,Division A1,Account 01,000-555-0101,C004,Performance Max,Conversion values tracked,30,1,1,0,Agency A,0.83,Yes,
+Agency A,Division A1,Account 01,000-555-0101,C004,Performance Max,Audience signals added,25,0,0,0,Agency A,0.67,No,Add customer lists and custom segments as signals
+Agency A,Division A1,Account 01,000-555-0101,C004,Performance Max,Brand exclusions reviewed,15,1,1,1,Agency D,0.83,Yes,
+Agency A,Division A1,Account 01,000-555-0101,C005,App,App conversion tracking linked,35,1,1,1,Agency A,0.83,Yes,
+Agency A,Division A1,Account 01,000-555-0101,C005,App,Bidding to in-app actions,30,0,0,0,Agency B,0.83,No,Move from install bidding to in-app action bidding
+Agency A,Division A1,Account 01,000-555-0101,C005,App,All asset types filled,20,1,1,1,Agency C,0.83,Yes,
+Agency A,Division A1,Account 01,000-555-0101,C005,App,Deep links set up,15,0,0,0,Agency C,0.67,No,Set up deep links so ads open the right app screen
+Agency A,Division A1,Account 01,000-555-0101,C006,CMN,Product feed connected,35,1,1,1,Agency D,0.83,Yes,
+Agency A,Division A1,Account 01,000-555-0101,C006,CMN,Sales measured back to ads,30,0,0,0,Agency B,0.5,No,Link retailer sales data to the campaign
+Agency A,Division A1,Account 01,000-555-0101,C006,CMN,Retailer audiences used,20,0,0,0,Agency B,0.83,No,Add the retailer's shopper audiences
+Agency A,Division A1,Account 01,000-555-0101,C006,CMN,Product titles and images complete,15,0,0,0,Agency B,0.83,No,Fill the missing titles and images in the feed
+Agency A,Division A1,Account 02,000-555-0102,C007,Search,Broad match with Smart Bidding,35,0,0,1,Agency B,0.83,No,Test broad match in an experiment with Smart Bidding on
+Agency A,Division A1,Account 02,000-555-0102,C007,Search,Value-based bidding,30,1,1,1,Agency B,1.0,Yes,
+Agency A,Division A1,Account 02,000-555-0102,C007,Search,Responsive search ads rated Good or better,20,1,1,1,Agency A,1.0,Yes,
+Agency A,Division A1,Account 02,000-555-0102,C007,Search,Sitelinks and callouts and images,15,1,1,1,Agency A,0.83,Yes,
+Agency A,Division A1,Account 02,000-555-0102,C008,AI Max,Search term matching on,35,1,1,1,Agency A,1.0,Yes,
+Agency A,Division A1,Account 02,000-555-0102,C008,AI Max,Text customization on,25,1,1,1,Agency A,0.83,Yes,
+Agency A,Division A1,Account 02,000-555-0102,C008,AI Max,Final URL expansion on,20,0,0,0,Agency B,0.67,No,Turn it on and exclude pages that should not show
+Agency A,Division A1,Account 02,000-555-0102,C008,AI Max,Brand controls set,20,1,1,1,Agency C,0.83,Yes,
+Agency A,Division A1,Account 02,000-555-0102,C009,Demand Gen,Both image and video assets,30,1,1,1,Agency B,1.0,Yes,
+Agency A,Division A1,Account 02,000-555-0102,C009,Demand Gen,Enhanced conversions on,25,0,0,0,Agency B,1.0,No,Set up enhanced conversions
+Agency A,Division A1,Account 02,000-555-0102,C009,Demand Gen,Budget large enough to learn,25,1,1,0,Agency A,0.83,Yes,
+Agency A,Division A1,Account 02,000-555-0102,C009,Demand Gen,Lookalike segments used,20,1,1,1,Agency B,0.83,Yes,
+Agency A,Division A1,Account 02,000-555-0102,C010,Performance Max,All asset types filled,30,0,0,0,Agency A,0.83,No,Add the missing text or image or video assets
+Agency A,Division A1,Account 02,000-555-0102,C010,Performance Max,Conversion values tracked,30,0,0,0,Agency A,0.83,No,Send a value with every conversion
+Agency A,Division A1,Account 02,000-555-0102,C010,Performance Max,Audience signals added,25,1,1,1,Agency A,0.67,Yes,
+Agency A,Division A1,Account 02,000-555-0102,C010,Performance Max,Brand exclusions reviewed,15,1,1,1,Agency D,0.83,Yes,
+Agency A,Division A1,Account 02,000-555-0102,C011,App,App conversion tracking linked,35,1,1,1,Agency A,0.83,Yes,
+Agency A,Division A1,Account 02,000-555-0102,C011,App,Bidding to in-app actions,30,1,1,1,Agency B,0.83,Yes,
+Agency A,Division A1,Account 02,000-555-0102,C011,App,All asset types filled,20,1,1,1,Agency C,0.83,Yes,
+Agency A,Division A1,Account 02,000-555-0102,C011,App,Deep links set up,15,0,0,0,Agency C,0.67,No,Set up deep links so ads open the right app screen
+Agency A,Division A1,Account 02,000-555-0102,C012,CMN,Product feed connected,35,0,0,0,Agency D,0.83,No,Connect the retailer product feed
+Agency A,Division A1,Account 02,000-555-0102,C012,CMN,Sales measured back to ads,30,0,0,0,Agency B,0.5,No,Link retailer sales data to the campaign
+Agency A,Division A1,Account 02,000-555-0102,C012,CMN,Retailer audiences used,20,1,1,1,Agency B,0.83,Yes,
+Agency A,Division A1,Account 02,000-555-0102,C012,CMN,Product titles and images complete,15,1,1,1,Agency B,0.83,Yes,
+Agency A,Division A2,Account 03,000-555-0103,C013,Search,Broad match with Smart Bidding,35,1,1,1,Agency B,0.83,Yes,
+Agency A,Division A2,Account 03,000-555-0103,C013,Search,Value-based bidding,30,0,0,0,Agency B,1.0,No,Send conversion values and test Target ROAS
+Agency A,Division A2,Account 03,000-555-0103,C013,Search,Responsive search ads rated Good or better,20,1,1,1,Agency A,1.0,Yes,
+Agency A,Division A2,Account 03,000-555-0103,C013,Search,Sitelinks and callouts and images,15,1,1,1,Agency A,0.83,Yes,
+Agency A,Division A2,Account 03,000-555-0103,C014,AI Max,Search term matching on,35,1,1,1,Agency A,1.0,Yes,
+Agency A,Division A2,Account 03,000-555-0103,C014,AI Max,Text customization on,25,0,0,0,Agency A,0.83,No,Turn it on and check the generated text
+Agency A,Division A2,Account 03,000-555-0103,C014,AI Max,Final URL expansion on,20,0,0,0,Agency B,0.67,No,Turn it on and exclude pages that should not show
+Agency A,Division A2,Account 03,000-555-0103,C014,AI Max,Brand controls set,20,1,1,1,Agency C,0.83,Yes,
+Agency A,Division A2,Account 03,000-555-0103,C015,Demand Gen,Both image and video assets,30,1,1,1,Agency B,1.0,Yes,
+Agency A,Division A2,Account 03,000-555-0103,C015,Demand Gen,Enhanced conversions on,25,0,0,0,Agency B,1.0,No,Set up enhanced conversions
+Agency A,Division A2,Account 03,000-555-0103,C015,Demand Gen,Budget large enough to learn,25,0,0,0,Agency A,0.83,No,Raise the budget or combine small campaigns
+Agency A,Division A2,Account 03,000-555-0103,C015,Demand Gen,Lookalike segments used,20,0,0,0,Agency B,0.83,No,Build a lookalike from the best customer list
+Agency A,Division A2,Account 03,000-555-0103,C016,Performance Max,All asset types filled,30,1,1,1,Agency A,0.83,Yes,
+Agency A,Division A2,Account 03,000-555-0103,C016,Performance Max,Conversion values tracked,30,1,1,1,Agency A,0.83,Yes,
+Agency A,Division A2,Account 03,000-555-0103,C016,Performance Max,Audience signals added,25,0,0,0,Agency A,0.67,No,Add customer lists and custom segments as signals
+Agency A,Division A2,Account 03,000-555-0103,C016,Performance Max,Brand exclusions reviewed,15,0,0,0,Agency D,0.83,No,Decide whether brand searches should be excluded
+Agency A,Division A2,Account 03,000-555-0103,C017,App,App conversion tracking linked,35,1,1,0,Agency A,0.83,Yes,
+Agency A,Division A2,Account 03,000-555-0103,C017,App,Bidding to in-app actions,30,0,0,0,Agency B,0.83,No,Move from install bidding to in-app action bidding
+Agency A,Division A2,Account 03,000-555-0103,C017,App,All asset types filled,20,1,1,1,Agency C,0.83,Yes,
+Agency A,Division A2,Account 03,000-555-0103,C017,App,Deep links set up,15,0,0,0,Agency C,0.67,No,Set up deep links so ads open the right app screen
+Agency A,Division A2,Account 03,000-555-0103,C018,CMN,Product feed connected,35,1,1,0,Agency D,0.83,Yes,
+Agency A,Division A2,Account 03,000-555-0103,C018,CMN,Sales measured back to ads,30,1,1,1,Agency B,0.5,Yes,
+Agency A,Division A2,Account 03,000-555-0103,C018,CMN,Retailer audiences used,20,1,1,1,Agency B,0.83,Yes,
+Agency A,Division A2,Account 03,000-555-0103,C018,CMN,Product titles and images complete,15,1,1,1,Agency B,0.83,Yes,
+Agency A,Division A2,Account 04,000-555-0104,C019,Search,Broad match with Smart Bidding,35,0,0,1,Agency B,0.83,No,Test broad match in an experiment with Smart Bidding on
+Agency A,Division A2,Account 04,000-555-0104,C019,Search,Value-based bidding,30,1,1,0,Agency B,1.0,Yes,
+Agency A,Division A2,Account 04,000-555-0104,C019,Search,Responsive search ads rated Good or better,20,1,1,1,Agency A,1.0,Yes,
+Agency A,Division A2,Account 04,000-555-0104,C019,Search,Sitelinks and callouts and images,15,0,0,1,Agency A,0.83,No,Add the missing ad assets
+Agency A,Division A2,Account 04,000-555-0104,C020,AI Max,Search term matching on,35,1,1,1,Agency A,1.0,Yes,
+Agency A,Division A2,Account 04,000-555-0104,C020,AI Max,Text customization on,25,1,1,0,Agency A,0.83,Yes,
+Agency A,Division A2,Account 04,000-555-0104,C020,AI Max,Final URL expansion on,20,1,1,0,Agency B,0.67,Yes,
+Agency A,Division A2,Account 04,000-555-0104,C020,AI Max,Brand controls set,20,1,1,1,Agency C,0.83,Yes,
+Agency A,Division A2,Account 04,000-555-0104,C021,Demand Gen,Both image and video assets,30,1,1,1,Agency B,1.0,Yes,
+Agency A,Division A2,Account 04,000-555-0104,C021,Demand Gen,Enhanced conversions on,25,1,1,0,Agency B,1.0,Yes,
+Agency A,Division A2,Account 04,000-555-0104,C021,Demand Gen,Budget large enough to learn,25,1,1,0,Agency A,0.83,Yes,
+Agency A,Division A2,Account 04,000-555-0104,C021,Demand Gen,Lookalike segments used,20,0,0,0,Agency B,0.83,No,Build a lookalike from the best customer list
+Agency A,Division A2,Account 04,000-555-0104,C022,Performance Max,All asset types filled,30,1,1,1,Agency A,0.83,Yes,
+Agency A,Division A2,Account 04,000-555-0104,C022,Performance Max,Conversion values tracked,30,1,1,1,Agency A,0.83,Yes,
+Agency A,Division A2,Account 04,000-555-0104,C022,Performance Max,Audience signals added,25,1,1,1,Agency A,0.67,Yes,
+Agency A,Division A2,Account 04,000-555-0104,C022,Performance Max,Brand exclusions reviewed,15,1,1,1,Agency D,0.83,Yes,
+Agency A,Division A2,Account 04,000-555-0104,C023,App,App conversion tracking linked,35,1,1,1,Agency A,0.83,Yes,
+Agency A,Division A2,Account 04,000-555-0104,C023,App,Bidding to in-app actions,30,1,1,1,Agency B,0.83,Yes,
+Agency A,Division A2,Account 04,000-555-0104,C023,App,All asset types filled,20,0,0,0,Agency C,0.83,No,Add the missing text or image or video assets
+Agency A,Division A2,Account 04,000-555-0104,C023,App,Deep links set up,15,0,0,0,Agency C,0.67,No,Set up deep links so ads open the right app screen
+Agency A,Division A2,Account 04,000-555-0104,C024,CMN,Product feed connected,35,0,0,0,Agency D,0.83,No,Connect the retailer product feed
+Agency A,Division A2,Account 04,000-555-0104,C024,CMN,Sales measured back to ads,30,1,1,1,Agency B,0.5,Yes,
+Agency A,Division A2,Account 04,000-555-0104,C024,CMN,Retailer audiences used,20,1,1,0,Agency B,0.83,Yes,
+Agency A,Division A2,Account 04,000-555-0104,C024,CMN,Product titles and images complete,15,1,1,1,Agency B,0.83,Yes,
+Agency A,Division A3,Account 05,000-555-0105,C025,Search,Broad match with Smart Bidding,35,1,1,1,Agency B,0.83,Yes,
+Agency A,Division A3,Account 05,000-555-0105,C025,Search,Value-based bidding,30,1,1,1,Agency B,1.0,Yes,
+Agency A,Division A3,Account 05,000-555-0105,C025,Search,Responsive search ads rated Good or better,20,1,1,0,Agency A,1.0,Yes,
+Agency A,Division A3,Account 05,000-555-0105,C025,Search,Sitelinks and callouts and images,15,1,1,1,Agency A,0.83,Yes,
+Agency A,Division A3,Account 05,000-555-0105,C026,AI Max,Search term matching on,35,1,1,1,Agency A,1.0,Yes,
+Agency A,Division A3,Account 05,000-555-0105,C026,AI Max,Text customization on,25,1,1,0,Agency A,0.83,Yes,
+Agency A,Division A3,Account 05,000-555-0105,C026,AI Max,Final URL expansion on,20,1,1,1,Agency B,0.67,Yes,
+Agency A,Division A3,Account 05,000-555-0105,C026,AI Max,Brand controls set,20,1,1,1,Agency C,0.83,Yes,
+Agency A,Division A3,Account 05,000-555-0105,C027,Demand Gen,Both image and video assets,30,0,0,0,Agency B,1.0,No,Add the missing format
+Agency A,Division A3,Account 05,000-555-0105,C027,Demand Gen,Enhanced conversions on,25,1,1,1,Agency B,1.0,Yes,
+Agency A,Division A3,Account 05,000-555-0105,C027,Demand Gen,Budget large enough to learn,25,1,1,1,Agency A,0.83,Yes,
+Agency A,Division A3,Account 05,000-555-0105,C027,Demand Gen,Lookalike segments used,20,1,1,1,Agency B,0.83,Yes,
+Agency A,Division A3,Account 05,000-555-0105,C028,Performance Max,All asset types filled,30,1,1,0,Agency A,0.83,Yes,
+Agency A,Division A3,Account 05,000-555-0105,C028,Performance Max,Conversion values tracked,30,1,1,1,Agency A,0.83,Yes,
+Agency A,Division A3,Account 05,000-555-0105,C028,Performance Max,Audience signals added,25,1,1,1,Agency A,0.67,Yes,
+Agency A,Division A3,Account 05,000-555-0105,C028,Performance Max,Brand exclusions reviewed,15,0,0,0,Agency D,0.83,No,Decide whether brand searches should be excluded
+Agency A,Division A3,Account 05,000-555-0105,C029,App,App conversion tracking linked,35,0,0,0,Agency A,0.83,No,Link Firebase or an app attribution partner
+Agency A,Division A3,Account 05,000-555-0105,C029,App,Bidding to in-app actions,30,1,1,1,Agency B,0.83,Yes,
+Agency A,Division A3,Account 05,000-555-0105,C029,App,All asset types filled,20,1,1,1,Agency C,0.83,Yes,
+Agency A,Division A3,Account 05,000-555-0105,C029,App,Deep links set up,15,1,1,1,Agency C,0.67,Yes,
+Agency A,Division A3,Account 05,000-555-0105,C030,CMN,Product feed connected,35,1,1,1,Agency D,0.83,Yes,
+Agency A,Division A3,Account 05,000-555-0105,C030,CMN,Sales measured back to ads,30,0,0,0,Agency B,0.5,No,Link retailer sales data to the campaign
+Agency A,Division A3,Account 05,000-555-0105,C030,CMN,Retailer audiences used,20,1,1,1,Agency B,0.83,Yes,
+Agency A,Division A3,Account 05,000-555-0105,C030,CMN,Product titles and images complete,15,1,1,1,Agency B,0.83,Yes,
+Agency A,Division A3,Account 06,000-555-0106,C031,Search,Broad match with Smart Bidding,35,1,1,1,Agency B,0.83,Yes,
+Agency A,Division A3,Account 06,000-555-0106,C031,Search,Value-based bidding,30,1,1,1,Agency B,1.0,Yes,
+Agency A,Division A3,Account 06,000-555-0106,C031,Search,Responsive search ads rated Good or better,20,1,1,0,Agency A,1.0,Yes,
+Agency A,Division A3,Account 06,000-555-0106,C031,Search,Sitelinks and callouts and images,15,1,1,0,Agency A,0.83,Yes,
+Agency A,Division A3,Account 06,000-555-0106,C032,AI Max,Search term matching on,35,1,1,1,Agency A,1.0,Yes,
+Agency A,Division A3,Account 06,000-555-0106,C032,AI Max,Text customization on,25,1,1,1,Agency A,0.83,Yes,
+Agency A,Division A3,Account 06,000-555-0106,C032,AI Max,Final URL expansion on,20,0,0,0,Agency B,0.67,No,Turn it on and exclude pages that should not show
+Agency A,Division A3,Account 06,000-555-0106,C032,AI Max,Brand controls set,20,0,0,0,Agency C,0.83,No,Add brand inclusions and exclusions
+Agency A,Division A3,Account 06,000-555-0106,C033,Demand Gen,Both image and video assets,30,1,1,1,Agency B,1.0,Yes,
+Agency A,Division A3,Account 06,000-555-0106,C033,Demand Gen,Enhanced conversions on,25,1,1,0,Agency B,1.0,Yes,
+Agency A,Division A3,Account 06,000-555-0106,C033,Demand Gen,Budget large enough to learn,25,1,1,1,Agency A,0.83,Yes,
+Agency A,Division A3,Account 06,000-555-0106,C033,Demand Gen,Lookalike segments used,20,1,1,0,Agency B,0.83,Yes,
+Agency A,Division A3,Account 06,000-555-0106,C034,Performance Max,All asset types filled,30,1,1,1,Agency A,0.83,Yes,
+Agency A,Division A3,Account 06,000-555-0106,C034,Performance Max,Conversion values tracked,30,1,1,0,Agency A,0.83,Yes,
+Agency A,Division A3,Account 06,000-555-0106,C034,Performance Max,Audience signals added,25,1,1,1,Agency A,0.67,Yes,
+Agency A,Division A3,Account 06,000-555-0106,C034,Performance Max,Brand exclusions reviewed,15,1,1,1,Agency D,0.83,Yes,
+Agency A,Division A3,Account 06,000-555-0106,C035,App,App conversion tracking linked,35,1,1,1,Agency A,0.83,Yes,
+Agency A,Division A3,Account 06,000-555-0106,C035,App,Bidding to in-app actions,30,1,1,1,Agency B,0.83,Yes,
+Agency A,Division A3,Account 06,000-555-0106,C035,App,All asset types filled,20,0,0,0,Agency C,0.83,No,Add the missing text or image or video assets
+Agency A,Division A3,Account 06,000-555-0106,C035,App,Deep links set up,15,1,1,1,Agency C,0.67,Yes,
+Agency A,Division A3,Account 06,000-555-0106,C036,CMN,Product feed connected,35,1,1,1,Agency D,0.83,Yes,
+Agency A,Division A3,Account 06,000-555-0106,C036,CMN,Sales measured back to ads,30,0,0,0,Agency B,0.5,No,Link retailer sales data to the campaign
+Agency A,Division A3,Account 06,000-555-0106,C036,CMN,Retailer audiences used,20,0,0,0,Agency B,0.83,No,Add the retailer's shopper audiences
+Agency A,Division A3,Account 06,000-555-0106,C036,CMN,Product titles and images complete,15,0,0,1,Agency B,0.83,No,Fill the missing titles and images in the feed
+Agency B,Division B1,Account 07,000-555-0107,C037,Search,Broad match with Smart Bidding,35,1,1,1,Agency B,0.83,Yes,
+Agency B,Division B1,Account 07,000-555-0107,C037,Search,Value-based bidding,30,1,1,1,Agency B,1.0,Yes,
+Agency B,Division B1,Account 07,000-555-0107,C037,Search,Responsive search ads rated Good or better,20,1,1,0,Agency A,1.0,Yes,
+Agency B,Division B1,Account 07,000-555-0107,C037,Search,Sitelinks and callouts and images,15,1,1,1,Agency A,0.83,Yes,
+Agency B,Division B1,Account 07,000-555-0107,C038,AI Max,Search term matching on,35,1,1,0,Agency A,1.0,Yes,
+Agency B,Division B1,Account 07,000-555-0107,C038,AI Max,Text customization on,25,1,1,0,Agency A,0.83,Yes,
+Agency B,Division B1,Account 07,000-555-0107,C038,AI Max,Final URL expansion on,20,0,0,0,Agency B,0.67,No,Turn it on and exclude pages that should not show
+Agency B,Division B1,Account 07,000-555-0107,C038,AI Max,Brand controls set,20,1,1,0,Agency C,0.83,Yes,
+Agency B,Division B1,Account 07,000-555-0107,C039,Demand Gen,Both image and video assets,30,1,1,1,Agency B,1.0,Yes,
+Agency B,Division B1,Account 07,000-555-0107,C039,Demand Gen,Enhanced conversions on,25,1,1,1,Agency B,1.0,Yes,
+Agency B,Division B1,Account 07,000-555-0107,C039,Demand Gen,Budget large enough to learn,25,0,0,0,Agency A,0.83,No,Raise the budget or combine small campaigns
+Agency B,Division B1,Account 07,000-555-0107,C039,Demand Gen,Lookalike segments used,20,0,0,0,Agency B,0.83,No,Build a lookalike from the best customer list
+Agency B,Division B1,Account 07,000-555-0107,C040,Performance Max,All asset types filled,30,1,1,0,Agency A,0.83,Yes,
+Agency B,Division B1,Account 07,000-555-0107,C040,Performance Max,Conversion values tracked,30,1,1,1,Agency A,0.83,Yes,
+Agency B,Division B1,Account 07,000-555-0107,C040,Performance Max,Audience signals added,25,0,0,0,Agency A,0.67,No,Add customer lists and custom segments as signals
+Agency B,Division B1,Account 07,000-555-0107,C040,Performance Max,Brand exclusions reviewed,15,1,1,1,Agency D,0.83,Yes,
+Agency B,Division B1,Account 07,000-555-0107,C041,App,App conversion tracking linked,35,0,0,0,Agency A,0.83,No,Link Firebase or an app attribution partner
+Agency B,Division B1,Account 07,000-555-0107,C041,App,Bidding to in-app actions,30,1,1,1,Agency B,0.83,Yes,
+Agency B,Division B1,Account 07,000-555-0107,C041,App,All asset types filled,20,0,0,0,Agency C,0.83,No,Add the missing text or image or video assets
+Agency B,Division B1,Account 07,000-555-0107,C041,App,Deep links set up,15,1,1,1,Agency C,0.67,Yes,
+Agency B,Division B1,Account 07,000-555-0107,C042,CMN,Product feed connected,35,0,0,0,Agency D,0.83,No,Connect the retailer product feed
+Agency B,Division B1,Account 07,000-555-0107,C042,CMN,Sales measured back to ads,30,0,0,0,Agency B,0.5,No,Link retailer sales data to the campaign
+Agency B,Division B1,Account 07,000-555-0107,C042,CMN,Retailer audiences used,20,1,1,1,Agency B,0.83,Yes,
+Agency B,Division B1,Account 07,000-555-0107,C042,CMN,Product titles and images complete,15,0,0,0,Agency B,0.83,No,Fill the missing titles and images in the feed
+Agency B,Division B1,Account 08,000-555-0108,C043,Search,Broad match with Smart Bidding,35,1,1,1,Agency B,0.83,Yes,
+Agency B,Division B1,Account 08,000-555-0108,C043,Search,Value-based bidding,30,1,1,1,Agency B,1.0,Yes,
+Agency B,Division B1,Account 08,000-555-0108,C043,Search,Responsive search ads rated Good or better,20,1,1,0,Agency A,1.0,Yes,
+Agency B,Division B1,Account 08,000-555-0108,C043,Search,Sitelinks and callouts and images,15,0,0,0,Agency A,0.83,No,Add the missing ad assets
+Agency B,Division B1,Account 08,000-555-0108,C044,AI Max,Search term matching on,35,0,0,0,Agency A,1.0,No,Turn it on in an experiment and review search terms weekly
+Agency B,Division B1,Account 08,000-555-0108,C044,AI Max,Text customization on,25,1,1,0,Agency A,0.83,Yes,
+Agency B,Division B1,Account 08,000-555-0108,C044,AI Max,Final URL expansion on,20,0,0,0,Agency B,0.67,No,Turn it on and exclude pages that should not show
+Agency B,Division B1,Account 08,000-555-0108,C044,AI Max,Brand controls set,20,1,1,0,Agency C,0.83,Yes,
+Agency B,Division B1,Account 08,000-555-0108,C045,Demand Gen,Both image and video assets,30,1,1,1,Agency B,1.0,Yes,
+Agency B,Division B1,Account 08,000-555-0108,C045,Demand Gen,Enhanced conversions on,25,1,1,1,Agency B,1.0,Yes,
+Agency B,Division B1,Account 08,000-555-0108,C045,Demand Gen,Budget large enough to learn,25,1,1,0,Agency A,0.83,Yes,
+Agency B,Division B1,Account 08,000-555-0108,C045,Demand Gen,Lookalike segments used,20,1,1,0,Agency B,0.83,Yes,
+Agency B,Division B1,Account 08,000-555-0108,C046,Performance Max,All asset types filled,30,1,1,1,Agency A,0.83,Yes,
+Agency B,Division B1,Account 08,000-555-0108,C046,Performance Max,Conversion values tracked,30,0,0,0,Agency A,0.83,No,Send a value with every conversion
+Agency B,Division B1,Account 08,000-555-0108,C046,Performance Max,Audience signals added,25,1,1,0,Agency A,0.67,Yes,
+Agency B,Division B1,Account 08,000-555-0108,C046,Performance Max,Brand exclusions reviewed,15,0,0,0,Agency D,0.83,No,Decide whether brand searches should be excluded
+Agency B,Division B1,Account 08,000-555-0108,C047,App,App conversion tracking linked,35,0,0,0,Agency A,0.83,No,Link Firebase or an app attribution partner
+Agency B,Division B1,Account 08,000-555-0108,C047,App,Bidding to in-app actions,30,1,1,0,Agency B,0.83,Yes,
+Agency B,Division B1,Account 08,000-555-0108,C047,App,All asset types filled,20,0,0,0,Agency C,0.83,No,Add the missing text or image or video assets
+Agency B,Division B1,Account 08,000-555-0108,C047,App,Deep links set up,15,1,1,1,Agency C,0.67,Yes,
+Agency B,Division B1,Account 08,000-555-0108,C048,CMN,Product feed connected,35,1,1,0,Agency D,0.83,Yes,
+Agency B,Division B1,Account 08,000-555-0108,C048,CMN,Sales measured back to ads,30,1,1,1,Agency B,0.5,Yes,
+Agency B,Division B1,Account 08,000-555-0108,C048,CMN,Retailer audiences used,20,1,1,1,Agency B,0.83,Yes,
+Agency B,Division B1,Account 08,000-555-0108,C048,CMN,Product titles and images complete,15,1,1,0,Agency B,0.83,Yes,
+Agency B,Division B2,Account 09,000-555-0109,C049,Search,Broad match with Smart Bidding,35,1,1,1,Agency B,0.83,Yes,
+Agency B,Division B2,Account 09,000-555-0109,C049,Search,Value-based bidding,30,1,1,1,Agency B,1.0,Yes,
+Agency B,Division B2,Account 09,000-555-0109,C049,Search,Responsive search ads rated Good or better,20,0,0,0,Agency A,1.0,No,Add more distinct headlines and descriptions
+Agency B,Division B2,Account 09,000-555-0109,C049,Search,Sitelinks and callouts and images,15,1,1,1,Agency A,0.83,Yes,
+Agency B,Division B2,Account 09,000-555-0109,C050,AI Max,Search term matching on,35,0,0,0,Agency A,1.0,No,Turn it on in an experiment and review search terms weekly
+Agency B,Division B2,Account 09,000-555-0109,C050,AI Max,Text customization on,25,1,1,1,Agency A,0.83,Yes,
+Agency B,Division B2,Account 09,000-555-0109,C050,AI Max,Final URL expansion on,20,1,1,0,Agency B,0.67,Yes,
+Agency B,Division B2,Account 09,000-555-0109,C050,AI Max,Brand controls set,20,0,0,0,Agency C,0.83,No,Add brand inclusions and exclusions
+Agency B,Division B2,Account 09,000-555-0109,C051,Demand Gen,Both image and video assets,30,1,1,0,Agency B,1.0,Yes,
+Agency B,Division B2,Account 09,000-555-0109,C051,Demand Gen,Enhanced conversions on,25,1,0,0,Agency B,1.0,Yes,
+Agency B,Division B2,Account 09,000-555-0109,C051,Demand Gen,Budget large enough to learn,25,1,1,1,Agency A,0.83,Yes,
+Agency B,Division B2,Account 09,000-555-0109,C051,Demand Gen,Lookalike segments used,20,1,1,0,Agency B,0.83,Yes,
+Agency B,Division B2,Account 09,000-555-0109,C052,Performance Max,All asset types filled,30,1,1,1,Agency A,0.83,Yes,
+Agency B,Division B2,Account 09,000-555-0109,C052,Performance Max,Conversion values tracked,30,1,1,1,Agency A,0.83,Yes,
+Agency B,Division B2,Account 09,000-555-0109,C052,Performance Max,Audience signals added,25,1,1,0,Agency A,0.67,Yes,
+Agency B,Division B2,Account 09,000-555-0109,C052,Performance Max,Brand exclusions reviewed,15,1,1,0,Agency D,0.83,Yes,
+Agency B,Division B2,Account 09,000-555-0109,C053,App,App conversion tracking linked,35,1,1,1,Agency A,0.83,Yes,
+Agency B,Division B2,Account 09,000-555-0109,C053,App,Bidding to in-app actions,30,1,0,0,Agency B,0.83,Yes,
+Agency B,Division B2,Account 09,000-555-0109,C053,App,All asset types filled,20,1,1,1,Agency C,0.83,Yes,
+Agency B,Division B2,Account 09,000-555-0109,C053,App,Deep links set up,15,0,0,1,Agency C,0.67,No,Set up deep links so ads open the right app screen
+Agency B,Division B2,Account 09,000-555-0109,C054,CMN,Product feed connected,35,0,0,0,Agency D,0.83,No,Connect the retailer product feed
+Agency B,Division B2,Account 09,000-555-0109,C054,CMN,Sales measured back to ads,30,1,1,0,Agency B,0.5,Yes,
+Agency B,Division B2,Account 09,000-555-0109,C054,CMN,Retailer audiences used,20,0,0,0,Agency B,0.83,No,Add the retailer's shopper audiences
+Agency B,Division B2,Account 09,000-555-0109,C054,CMN,Product titles and images complete,15,1,1,1,Agency B,0.83,Yes,
+Agency B,Division B2,Account 10,000-555-0110,C055,Search,Broad match with Smart Bidding,35,1,1,0,Agency B,0.83,Yes,
+Agency B,Division B2,Account 10,000-555-0110,C055,Search,Value-based bidding,30,1,1,1,Agency B,1.0,Yes,
+Agency B,Division B2,Account 10,000-555-0110,C055,Search,Responsive search ads rated Good or better,20,0,0,0,Agency A,1.0,No,Add more distinct headlines and descriptions
+Agency B,Division B2,Account 10,000-555-0110,C055,Search,Sitelinks and callouts and images,15,1,1,1,Agency A,0.83,Yes,
+Agency B,Division B2,Account 10,000-555-0110,C056,AI Max,Search term matching on,35,0,0,0,Agency A,1.0,No,Turn it on in an experiment and review search terms weekly
+Agency B,Division B2,Account 10,000-555-0110,C056,AI Max,Text customization on,25,1,1,0,Agency A,0.83,Yes,
+Agency B,Division B2,Account 10,000-555-0110,C056,AI Max,Final URL expansion on,20,1,1,0,Agency B,0.67,Yes,
+Agency B,Division B2,Account 10,000-555-0110,C056,AI Max,Brand controls set,20,0,0,0,Agency C,0.83,No,Add brand inclusions and exclusions
+Agency B,Division B2,Account 10,000-555-0110,C057,Demand Gen,Both image and video assets,30,1,1,1,Agency B,1.0,Yes,
+Agency B,Division B2,Account 10,000-555-0110,C057,Demand Gen,Enhanced conversions on,25,1,1,1,Agency B,1.0,Yes,
+Agency B,Division B2,Account 10,000-555-0110,C057,Demand Gen,Budget large enough to learn,25,0,0,0,Agency A,0.83,No,Raise the budget or combine small campaigns
+Agency B,Division B2,Account 10,000-555-0110,C057,Demand Gen,Lookalike segments used,20,1,1,1,Agency B,0.83,Yes,
+Agency B,Division B2,Account 10,000-555-0110,C058,Performance Max,All asset types filled,30,0,0,0,Agency A,0.83,No,Add the missing text or image or video assets
+Agency B,Division B2,Account 10,000-555-0110,C058,Performance Max,Conversion values tracked,30,1,1,1,Agency A,0.83,Yes,
+Agency B,Division B2,Account 10,000-555-0110,C058,Performance Max,Audience signals added,25,0,0,0,Agency A,0.67,No,Add customer lists and custom segments as signals
+Agency B,Division B2,Account 10,000-555-0110,C058,Performance Max,Brand exclusions reviewed,15,0,0,0,Agency D,0.83,No,Decide whether brand searches should be excluded
+Agency B,Division B2,Account 10,000-555-0110,C059,App,App conversion tracking linked,35,0,0,0,Agency A,0.83,No,Link Firebase or an app attribution partner
+Agency B,Division B2,Account 10,000-555-0110,C059,App,Bidding to in-app actions,30,0,0,0,Agency B,0.83,No,Move from install bidding to in-app action bidding
+Agency B,Division B2,Account 10,000-555-0110,C059,App,All asset types filled,20,1,1,0,Agency C,0.83,Yes,
+Agency B,Division B2,Account 10,000-555-0110,C059,App,Deep links set up,15,0,0,1,Agency C,0.67,No,Set up deep links so ads open the right app screen
+Agency B,Division B2,Account 10,000-555-0110,C060,CMN,Product feed connected,35,1,1,1,Agency D,0.83,Yes,
+Agency B,Division B2,Account 10,000-555-0110,C060,CMN,Sales measured back to ads,30,1,0,0,Agency B,0.5,Yes,
+Agency B,Division B2,Account 10,000-555-0110,C060,CMN,Retailer audiences used,20,1,1,1,Agency B,0.83,Yes,
+Agency B,Division B2,Account 10,000-555-0110,C060,CMN,Product titles and images complete,15,1,1,1,Agency B,0.83,Yes,
+Agency B,Division B3,Account 11,000-555-0111,C061,Search,Broad match with Smart Bidding,35,1,1,0,Agency B,0.83,Yes,
+Agency B,Division B3,Account 11,000-555-0111,C061,Search,Value-based bidding,30,1,1,1,Agency B,1.0,Yes,
+Agency B,Division B3,Account 11,000-555-0111,C061,Search,Responsive search ads rated Good or better,20,1,1,1,Agency A,1.0,Yes,
+Agency B,Division B3,Account 11,000-555-0111,C061,Search,Sitelinks and callouts and images,15,1,1,0,Agency A,0.83,Yes,
+Agency B,Division B3,Account 11,000-555-0111,C062,AI Max,Search term matching on,35,0,0,0,Agency A,1.0,No,Turn it on in an experiment and review search terms weekly
+Agency B,Division B3,Account 11,000-555-0111,C062,AI Max,Text customization on,25,1,1,0,Agency A,0.83,Yes,
+Agency B,Division B3,Account 11,000-555-0111,C062,AI Max,Final URL expansion on,20,1,1,0,Agency B,0.67,Yes,
+Agency B,Division B3,Account 11,000-555-0111,C062,AI Max,Brand controls set,20,1,1,0,Agency C,0.83,Yes,
+Agency B,Division B3,Account 11,000-555-0111,C063,Demand Gen,Both image and video assets,30,1,1,0,Agency B,1.0,Yes,
+Agency B,Division B3,Account 11,000-555-0111,C063,Demand Gen,Enhanced conversions on,25,1,1,1,Agency B,1.0,Yes,
+Agency B,Division B3,Account 11,000-555-0111,C063,Demand Gen,Budget large enough to learn,25,0,0,0,Agency A,0.83,No,Raise the budget or combine small campaigns
+Agency B,Division B3,Account 11,000-555-0111,C063,Demand Gen,Lookalike segments used,20,1,0,0,Agency B,0.83,Yes,
+Agency B,Division B3,Account 11,000-555-0111,C064,Performance Max,All asset types filled,30,1,1,1,Agency A,0.83,Yes,
+Agency B,Division B3,Account 11,000-555-0111,C064,Performance Max,Conversion values tracked,30,1,0,0,Agency A,0.83,Yes,
+Agency B,Division B3,Account 11,000-555-0111,C064,Performance Max,Audience signals added,25,1,1,1,Agency A,0.67,Yes,
+Agency B,Division B3,Account 11,000-555-0111,C064,Performance Max,Brand exclusions reviewed,15,1,1,0,Agency D,0.83,Yes,
+Agency B,Division B3,Account 11,000-555-0111,C065,App,App conversion tracking linked,35,1,1,0,Agency A,0.83,Yes,
+Agency B,Division B3,Account 11,000-555-0111,C065,App,Bidding to in-app actions,30,1,1,1,Agency B,0.83,Yes,
+Agency B,Division B3,Account 11,000-555-0111,C065,App,All asset types filled,20,0,0,0,Agency C,0.83,No,Add the missing text or image or video assets
+Agency B,Division B3,Account 11,000-555-0111,C065,App,Deep links set up,15,0,0,0,Agency C,0.67,No,Set up deep links so ads open the right app screen
+Agency B,Division B3,Account 11,000-555-0111,C066,CMN,Product feed connected,35,0,0,0,Agency D,0.83,No,Connect the retailer product feed
+Agency B,Division B3,Account 11,000-555-0111,C066,CMN,Sales measured back to ads,30,0,0,0,Agency B,0.5,No,Link retailer sales data to the campaign
+Agency B,Division B3,Account 11,000-555-0111,C066,CMN,Retailer audiences used,20,1,1,0,Agency B,0.83,Yes,
+Agency B,Division B3,Account 11,000-555-0111,C066,CMN,Product titles and images complete,15,1,1,0,Agency B,0.83,Yes,
+Agency B,Division B3,Account 12,000-555-0112,C067,Search,Broad match with Smart Bidding,35,0,0,0,Agency B,0.83,No,Test broad match in an experiment with Smart Bidding on
+Agency B,Division B3,Account 12,000-555-0112,C067,Search,Value-based bidding,30,1,1,1,Agency B,1.0,Yes,
+Agency B,Division B3,Account 12,000-555-0112,C067,Search,Responsive search ads rated Good or better,20,1,1,1,Agency A,1.0,Yes,
+Agency B,Division B3,Account 12,000-555-0112,C067,Search,Sitelinks and callouts and images,15,1,1,1,Agency A,0.83,Yes,
+Agency B,Division B3,Account 12,000-555-0112,C068,AI Max,Search term matching on,35,1,1,1,Agency A,1.0,Yes,
+Agency B,Division B3,Account 12,000-555-0112,C068,AI Max,Text customization on,25,0,0,0,Agency A,0.83,No,Turn it on and check the generated text
+Agency B,Division B3,Account 12,000-555-0112,C068,AI Max,Final URL expansion on,20,1,1,0,Agency B,0.67,Yes,
+Agency B,Division B3,Account 12,000-555-0112,C068,AI Max,Brand controls set,20,0,0,0,Agency C,0.83,No,Add brand inclusions and exclusions
+Agency B,Division B3,Account 12,000-555-0112,C069,Demand Gen,Both image and video assets,30,1,0,0,Agency B,1.0,Yes,
+Agency B,Division B3,Account 12,000-555-0112,C069,Demand Gen,Enhanced conversions on,25,1,1,1,Agency B,1.0,Yes,
+Agency B,Division B3,Account 12,000-555-0112,C069,Demand Gen,Budget large enough to learn,25,1,1,1,Agency A,0.83,Yes,
+Agency B,Division B3,Account 12,000-555-0112,C069,Demand Gen,Lookalike segments used,20,1,1,1,Agency B,0.83,Yes,
+Agency B,Division B3,Account 12,000-555-0112,C070,Performance Max,All asset types filled,30,1,1,1,Agency A,0.83,Yes,
+Agency B,Division B3,Account 12,000-555-0112,C070,Performance Max,Conversion values tracked,30,1,1,1,Agency A,0.83,Yes,
+Agency B,Division B3,Account 12,000-555-0112,C070,Performance Max,Audience signals added,25,0,0,0,Agency A,0.67,No,Add customer lists and custom segments as signals
+Agency B,Division B3,Account 12,000-555-0112,C070,Performance Max,Brand exclusions reviewed,15,1,1,1,Agency D,0.83,Yes,
+Agency B,Division B3,Account 12,000-555-0112,C071,App,App conversion tracking linked,35,1,1,1,Agency A,0.83,Yes,
+Agency B,Division B3,Account 12,000-555-0112,C071,App,Bidding to in-app actions,30,1,1,1,Agency B,0.83,Yes,
+Agency B,Division B3,Account 12,000-555-0112,C071,App,All asset types filled,20,0,0,0,Agency C,0.83,No,Add the missing text or image or video assets
+Agency B,Division B3,Account 12,000-555-0112,C071,App,Deep links set up,15,1,1,1,Agency C,0.67,Yes,
+Agency B,Division B3,Account 12,000-555-0112,C072,CMN,Product feed connected,35,1,1,0,Agency D,0.83,Yes,
+Agency B,Division B3,Account 12,000-555-0112,C072,CMN,Sales measured back to ads,30,0,0,1,Agency B,0.5,No,Link retailer sales data to the campaign
+Agency B,Division B3,Account 12,000-555-0112,C072,CMN,Retailer audiences used,20,1,1,0,Agency B,0.83,Yes,
+Agency B,Division B3,Account 12,000-555-0112,C072,CMN,Product titles and images complete,15,1,1,0,Agency B,0.83,Yes,
+Agency C,Division C1,Account 13,000-555-0113,C073,Search,Broad match with Smart Bidding,35,1,1,1,Agency B,0.83,Yes,
+Agency C,Division C1,Account 13,000-555-0113,C073,Search,Value-based bidding,30,0,0,0,Agency B,1.0,No,Send conversion values and test Target ROAS
+Agency C,Division C1,Account 13,000-555-0113,C073,Search,Responsive search ads rated Good or better,20,1,1,1,Agency A,1.0,Yes,
+Agency C,Division C1,Account 13,000-555-0113,C073,Search,Sitelinks and callouts and images,15,0,0,0,Agency A,0.83,No,Add the missing ad assets
+Agency C,Division C1,Account 13,000-555-0113,C074,AI Max,Search term matching on,35,1,1,0,Agency A,1.0,Yes,
+Agency C,Division C1,Account 13,000-555-0113,C074,AI Max,Text customization on,25,1,1,0,Agency A,0.83,Yes,
+Agency C,Division C1,Account 13,000-555-0113,C074,AI Max,Final URL expansion on,20,0,0,0,Agency B,0.67,No,Turn it on and exclude pages that should not show
+Agency C,Division C1,Account 13,000-555-0113,C074,AI Max,Brand controls set,20,1,1,0,Agency C,0.83,Yes,
+Agency C,Division C1,Account 13,000-555-0113,C075,Demand Gen,Both image and video assets,30,1,1,1,Agency B,1.0,Yes,
+Agency C,Division C1,Account 13,000-555-0113,C075,Demand Gen,Enhanced conversions on,25,1,1,0,Agency B,1.0,Yes,
+Agency C,Division C1,Account 13,000-555-0113,C075,Demand Gen,Budget large enough to learn,25,0,0,0,Agency A,0.83,No,Raise the budget or combine small campaigns
+Agency C,Division C1,Account 13,000-555-0113,C075,Demand Gen,Lookalike segments used,20,1,0,0,Agency B,0.83,Yes,
+Agency C,Division C1,Account 13,000-555-0113,C076,Performance Max,All asset types filled,30,1,1,1,Agency A,0.83,Yes,
+Agency C,Division C1,Account 13,000-555-0113,C076,Performance Max,Conversion values tracked,30,0,0,0,Agency A,0.83,No,Send a value with every conversion
+Agency C,Division C1,Account 13,000-555-0113,C076,Performance Max,Audience signals added,25,1,1,1,Agency A,0.67,Yes,
+Agency C,Division C1,Account 13,000-555-0113,C076,Performance Max,Brand exclusions reviewed,15,1,1,0,Agency D,0.83,Yes,
+Agency C,Division C1,Account 13,000-555-0113,C077,App,App conversion tracking linked,35,0,0,0,Agency A,0.83,No,Link Firebase or an app attribution partner
+Agency C,Division C1,Account 13,000-555-0113,C077,App,Bidding to in-app actions,30,1,1,1,Agency B,0.83,Yes,
+Agency C,Division C1,Account 13,000-555-0113,C077,App,All asset types filled,20,1,1,1,Agency C,0.83,Yes,
+Agency C,Division C1,Account 13,000-555-0113,C077,App,Deep links set up,15,0,0,0,Agency C,0.67,No,Set up deep links so ads open the right app screen
+Agency C,Division C1,Account 13,000-555-0113,C078,CMN,Product feed connected,35,1,1,1,Agency D,0.83,Yes,
+Agency C,Division C1,Account 13,000-555-0113,C078,CMN,Sales measured back to ads,30,1,1,0,Agency B,0.5,Yes,
+Agency C,Division C1,Account 13,000-555-0113,C078,CMN,Retailer audiences used,20,1,1,0,Agency B,0.83,Yes,
+Agency C,Division C1,Account 13,000-555-0113,C078,CMN,Product titles and images complete,15,1,1,1,Agency B,0.83,Yes,
+Agency C,Division C1,Account 14,000-555-0114,C079,Search,Broad match with Smart Bidding,35,1,0,0,Agency B,0.83,Yes,
+Agency C,Division C1,Account 14,000-555-0114,C079,Search,Value-based bidding,30,1,1,1,Agency B,1.0,Yes,
+Agency C,Division C1,Account 14,000-555-0114,C079,Search,Responsive search ads rated Good or better,20,1,1,1,Agency A,1.0,Yes,
+Agency C,Division C1,Account 14,000-555-0114,C079,Search,Sitelinks and callouts and images,15,0,0,0,Agency A,0.83,No,Add the missing ad assets
+Agency C,Division C1,Account 14,000-555-0114,C080,AI Max,Search term matching on,35,1,1,1,Agency A,1.0,Yes,
+Agency C,Division C1,Account 14,000-555-0114,C080,AI Max,Text customization on,25,0,0,0,Agency A,0.83,No,Turn it on and check the generated text
+Agency C,Division C1,Account 14,000-555-0114,C080,AI Max,Final URL expansion on,20,0,0,0,Agency B,0.67,No,Turn it on and exclude pages that should not show
+Agency C,Division C1,Account 14,000-555-0114,C080,AI Max,Brand controls set,20,1,1,1,Agency C,0.83,Yes,
+Agency C,Division C1,Account 14,000-555-0114,C081,Demand Gen,Both image and video assets,30,1,1,1,Agency B,1.0,Yes,
+Agency C,Division C1,Account 14,000-555-0114,C081,Demand Gen,Enhanced conversions on,25,1,1,1,Agency B,1.0,Yes,
+Agency C,Division C1,Account 14,000-555-0114,C081,Demand Gen,Budget large enough to learn,25,1,1,0,Agency A,0.83,Yes,
+Agency C,Division C1,Account 14,000-555-0114,C081,Demand Gen,Lookalike segments used,20,1,1,1,Agency B,0.83,Yes,
+Agency C,Division C1,Account 14,000-555-0114,C082,Performance Max,All asset types filled,30,0,0,0,Agency A,0.83,No,Add the missing text or image or video assets
+Agency C,Division C1,Account 14,000-555-0114,C082,Performance Max,Conversion values tracked,30,1,1,1,Agency A,0.83,Yes,
+Agency C,Division C1,Account 14,000-555-0114,C082,Performance Max,Audience signals added,25,1,1,1,Agency A,0.67,Yes,
+Agency C,Division C1,Account 14,000-555-0114,C082,Performance Max,Brand exclusions reviewed,15,1,1,1,Agency D,0.83,Yes,
+Agency C,Division C1,Account 14,000-555-0114,C083,App,App conversion tracking linked,35,0,0,0,Agency A,0.83,No,Link Firebase or an app attribution partner
+Agency C,Division C1,Account 14,000-555-0114,C083,App,Bidding to in-app actions,30,1,1,1,Agency B,0.83,Yes,
+Agency C,Division C1,Account 14,000-555-0114,C083,App,All asset types filled,20,1,1,0,Agency C,0.83,Yes,
+Agency C,Division C1,Account 14,000-555-0114,C083,App,Deep links set up,15,1,1,1,Agency C,0.67,Yes,
+Agency C,Division C1,Account 14,000-555-0114,C084,CMN,Product feed connected,35,1,1,1,Agency D,0.83,Yes,
+Agency C,Division C1,Account 14,000-555-0114,C084,CMN,Sales measured back to ads,30,1,1,1,Agency B,0.5,Yes,
+Agency C,Division C1,Account 14,000-555-0114,C084,CMN,Retailer audiences used,20,0,0,0,Agency B,0.83,No,Add the retailer's shopper audiences
+Agency C,Division C1,Account 14,000-555-0114,C084,CMN,Product titles and images complete,15,0,0,0,Agency B,0.83,No,Fill the missing titles and images in the feed
+Agency C,Division C2,Account 15,000-555-0115,C085,Search,Broad match with Smart Bidding,35,0,0,0,Agency B,0.83,No,Test broad match in an experiment with Smart Bidding on
+Agency C,Division C2,Account 15,000-555-0115,C085,Search,Value-based bidding,30,0,0,0,Agency B,1.0,No,Send conversion values and test Target ROAS
+Agency C,Division C2,Account 15,000-555-0115,C085,Search,Responsive search ads rated Good or better,20,0,0,0,Agency A,1.0,No,Add more distinct headlines and descriptions
+Agency C,Division C2,Account 15,000-555-0115,C085,Search,Sitelinks and callouts and images,15,0,0,0,Agency A,0.83,No,Add the missing ad assets
+Agency C,Division C2,Account 15,000-555-0115,C086,AI Max,Search term matching on,35,0,0,0,Agency A,1.0,No,Turn it on in an experiment and review search terms weekly
+Agency C,Division C2,Account 15,000-555-0115,C086,AI Max,Text customization on,25,1,0,0,Agency A,0.83,Yes,
+Agency C,Division C2,Account 15,000-555-0115,C086,AI Max,Final URL expansion on,20,0,0,0,Agency B,0.67,No,Turn it on and exclude pages that should not show
+Agency C,Division C2,Account 15,000-555-0115,C086,AI Max,Brand controls set,20,1,1,1,Agency C,0.83,Yes,
+Agency C,Division C2,Account 15,000-555-0115,C087,Demand Gen,Both image and video assets,30,1,1,1,Agency B,1.0,Yes,
+Agency C,Division C2,Account 15,000-555-0115,C087,Demand Gen,Enhanced conversions on,25,0,0,0,Agency B,1.0,No,Set up enhanced conversions
+Agency C,Division C2,Account 15,000-555-0115,C087,Demand Gen,Budget large enough to learn,25,1,1,1,Agency A,0.83,Yes,
+Agency C,Division C2,Account 15,000-555-0115,C087,Demand Gen,Lookalike segments used,20,0,0,0,Agency B,0.83,No,Build a lookalike from the best customer list
+Agency C,Division C2,Account 15,000-555-0115,C088,Performance Max,All asset types filled,30,1,1,0,Agency A,0.83,Yes,
+Agency C,Division C2,Account 15,000-555-0115,C088,Performance Max,Conversion values tracked,30,1,1,1,Agency A,0.83,Yes,
+Agency C,Division C2,Account 15,000-555-0115,C088,Performance Max,Audience signals added,25,0,0,0,Agency A,0.67,No,Add customer lists and custom segments as signals
+Agency C,Division C2,Account 15,000-555-0115,C088,Performance Max,Brand exclusions reviewed,15,0,0,0,Agency D,0.83,No,Decide whether brand searches should be excluded
+Agency C,Division C2,Account 15,000-555-0115,C089,App,App conversion tracking linked,35,0,0,0,Agency A,0.83,No,Link Firebase or an app attribution partner
+Agency C,Division C2,Account 15,000-555-0115,C089,App,Bidding to in-app actions,30,1,1,0,Agency B,0.83,Yes,
+Agency C,Division C2,Account 15,000-555-0115,C089,App,All asset types filled,20,0,0,0,Agency C,0.83,No,Add the missing text or image or video assets
+Agency C,Division C2,Account 15,000-555-0115,C089,App,Deep links set up,15,1,1,1,Agency C,0.67,Yes,
+Agency C,Division C2,Account 15,000-555-0115,C090,CMN,Product feed connected,35,0,0,0,Agency D,0.83,No,Connect the retailer product feed
+Agency C,Division C2,Account 15,000-555-0115,C090,CMN,Sales measured back to ads,30,0,0,0,Agency B,0.5,No,Link retailer sales data to the campaign
+Agency C,Division C2,Account 15,000-555-0115,C090,CMN,Retailer audiences used,20,0,0,0,Agency B,0.83,No,Add the retailer's shopper audiences
+Agency C,Division C2,Account 15,000-555-0115,C090,CMN,Product titles and images complete,15,0,0,0,Agency B,0.83,No,Fill the missing titles and images in the feed
+Agency C,Division C2,Account 16,000-555-0116,C091,Search,Broad match with Smart Bidding,35,1,1,0,Agency B,0.83,Yes,
+Agency C,Division C2,Account 16,000-555-0116,C091,Search,Value-based bidding,30,1,1,0,Agency B,1.0,Yes,
+Agency C,Division C2,Account 16,000-555-0116,C091,Search,Responsive search ads rated Good or better,20,1,1,1,Agency A,1.0,Yes,
+Agency C,Division C2,Account 16,000-555-0116,C091,Search,Sitelinks and callouts and images,15,0,0,0,Agency A,0.83,No,Add the missing ad assets
+Agency C,Division C2,Account 16,000-555-0116,C092,AI Max,Search term matching on,35,1,1,1,Agency A,1.0,Yes,
+Agency C,Division C2,Account 16,000-555-0116,C092,AI Max,Text customization on,25,0,0,0,Agency A,0.83,No,Turn it on and check the generated text
+Agency C,Division C2,Account 16,000-555-0116,C092,AI Max,Final URL expansion on,20,0,0,0,Agency B,0.67,No,Turn it on and exclude pages that should not show
+Agency C,Division C2,Account 16,000-555-0116,C092,AI Max,Brand controls set,20,1,1,0,Agency C,0.83,Yes,
+Agency C,Division C2,Account 16,000-555-0116,C093,Demand Gen,Both image and video assets,30,0,0,0,Agency B,1.0,No,Add the missing format
+Agency C,Division C2,Account 16,000-555-0116,C093,Demand Gen,Enhanced conversions on,25,0,0,0,Agency B,1.0,No,Set up enhanced conversions
+Agency C,Division C2,Account 16,000-555-0116,C093,Demand Gen,Budget large enough to learn,25,0,0,0,Agency A,0.83,No,Raise the budget or combine small campaigns
+Agency C,Division C2,Account 16,000-555-0116,C093,Demand Gen,Lookalike segments used,20,1,1,1,Agency B,0.83,Yes,
+Agency C,Division C2,Account 16,000-555-0116,C094,Performance Max,All asset types filled,30,1,1,0,Agency A,0.83,Yes,
+Agency C,Division C2,Account 16,000-555-0116,C094,Performance Max,Conversion values tracked,30,1,1,1,Agency A,0.83,Yes,
+Agency C,Division C2,Account 16,000-555-0116,C094,Performance Max,Audience signals added,25,1,1,1,Agency A,0.67,Yes,
+Agency C,Division C2,Account 16,000-555-0116,C094,Performance Max,Brand exclusions reviewed,15,1,1,1,Agency D,0.83,Yes,
+Agency C,Division C2,Account 16,000-555-0116,C095,App,App conversion tracking linked,35,1,1,1,Agency A,0.83,Yes,
+Agency C,Division C2,Account 16,000-555-0116,C095,App,Bidding to in-app actions,30,0,0,0,Agency B,0.83,No,Move from install bidding to in-app action bidding
+Agency C,Division C2,Account 16,000-555-0116,C095,App,All asset types filled,20,1,1,0,Agency C,0.83,Yes,
+Agency C,Division C2,Account 16,000-555-0116,C095,App,Deep links set up,15,1,1,1,Agency C,0.67,Yes,
+Agency C,Division C2,Account 16,000-555-0116,C096,CMN,Product feed connected,35,0,0,0,Agency D,0.83,No,Connect the retailer product feed
+Agency C,Division C2,Account 16,000-555-0116,C096,CMN,Sales measured back to ads,30,0,0,0,Agency B,0.5,No,Link retailer sales data to the campaign
+Agency C,Division C2,Account 16,000-555-0116,C096,CMN,Retailer audiences used,20,1,1,1,Agency B,0.83,Yes,
+Agency C,Division C2,Account 16,000-555-0116,C096,CMN,Product titles and images complete,15,1,1,0,Agency B,0.83,Yes,
+Agency C,Division C3,Account 17,000-555-0117,C097,Search,Broad match with Smart Bidding,35,0,0,0,Agency B,0.83,No,Test broad match in an experiment with Smart Bidding on
+Agency C,Division C3,Account 17,000-555-0117,C097,Search,Value-based bidding,30,1,1,1,Agency B,1.0,Yes,
+Agency C,Division C3,Account 17,000-555-0117,C097,Search,Responsive search ads rated Good or better,20,1,1,1,Agency A,1.0,Yes,
+Agency C,Division C3,Account 17,000-555-0117,C097,Search,Sitelinks and callouts and images,15,1,1,0,Agency A,0.83,Yes,
+Agency C,Division C3,Account 17,000-555-0117,C098,AI Max,Search term matching on,35,0,0,0,Agency A,1.0,No,Turn it on in an experiment and review search terms weekly
+Agency C,Division C3,Account 17,000-555-0117,C098,AI Max,Text customization on,25,1,1,1,Agency A,0.83,Yes,
+Agency C,Division C3,Account 17,000-555-0117,C098,AI Max,Final URL expansion on,20,1,1,1,Agency B,0.67,Yes,
+Agency C,Division C3,Account 17,000-555-0117,C098,AI Max,Brand controls set,20,1,1,0,Agency C,0.83,Yes,
+Agency C,Division C3,Account 17,000-555-0117,C099,Demand Gen,Both image and video assets,30,0,0,0,Agency B,1.0,No,Add the missing format
+Agency C,Division C3,Account 17,000-555-0117,C099,Demand Gen,Enhanced conversions on,25,0,0,0,Agency B,1.0,No,Set up enhanced conversions
+Agency C,Division C3,Account 17,000-555-0117,C099,Demand Gen,Budget large enough to learn,25,1,1,0,Agency A,0.83,Yes,
+Agency C,Division C3,Account 17,000-555-0117,C099,Demand Gen,Lookalike segments used,20,1,0,0,Agency B,0.83,Yes,
+Agency C,Division C3,Account 17,000-555-0117,C100,Performance Max,All asset types filled,30,0,0,1,Agency A,0.83,No,Add the missing text or image or video assets
+Agency C,Division C3,Account 17,000-555-0117,C100,Performance Max,Conversion values tracked,30,1,1,1,Agency A,0.83,Yes,
+Agency C,Division C3,Account 17,000-555-0117,C100,Performance Max,Audience signals added,25,1,1,1,Agency A,0.67,Yes,
+Agency C,Division C3,Account 17,000-555-0117,C100,Performance Max,Brand exclusions reviewed,15,0,0,0,Agency D,0.83,No,Decide whether brand searches should be excluded
+Agency C,Division C3,Account 17,000-555-0117,C101,App,App conversion tracking linked,35,1,1,1,Agency A,0.83,Yes,
+Agency C,Division C3,Account 17,000-555-0117,C101,App,Bidding to in-app actions,30,0,0,0,Agency B,0.83,No,Move from install bidding to in-app action bidding
+Agency C,Division C3,Account 17,000-555-0117,C101,App,All asset types filled,20,1,1,1,Agency C,0.83,Yes,
+Agency C,Division C3,Account 17,000-555-0117,C101,App,Deep links set up,15,1,1,0,Agency C,0.67,Yes,
+Agency C,Division C3,Account 17,000-555-0117,C102,CMN,Product feed connected,35,1,1,1,Agency D,0.83,Yes,
+Agency C,Division C3,Account 17,000-555-0117,C102,CMN,Sales measured back to ads,30,0,0,0,Agency B,0.5,No,Link retailer sales data to the campaign
+Agency C,Division C3,Account 17,000-555-0117,C102,CMN,Retailer audiences used,20,1,1,1,Agency B,0.83,Yes,
+Agency C,Division C3,Account 17,000-555-0117,C102,CMN,Product titles and images complete,15,1,1,1,Agency B,0.83,Yes,
+Agency C,Division C3,Account 18,000-555-0118,C103,Search,Broad match with Smart Bidding,35,1,1,1,Agency B,0.83,Yes,
+Agency C,Division C3,Account 18,000-555-0118,C103,Search,Value-based bidding,30,0,0,1,Agency B,1.0,No,Send conversion values and test Target ROAS
+Agency C,Division C3,Account 18,000-555-0118,C103,Search,Responsive search ads rated Good or better,20,0,0,0,Agency A,1.0,No,Add more distinct headlines and descriptions
+Agency C,Division C3,Account 18,000-555-0118,C103,Search,Sitelinks and callouts and images,15,1,1,1,Agency A,0.83,Yes,
+Agency C,Division C3,Account 18,000-555-0118,C104,AI Max,Search term matching on,35,1,1,1,Agency A,1.0,Yes,
+Agency C,Division C3,Account 18,000-555-0118,C104,AI Max,Text customization on,25,0,0,0,Agency A,0.83,No,Turn it on and check the generated text
+Agency C,Division C3,Account 18,000-555-0118,C104,AI Max,Final URL expansion on,20,1,1,1,Agency B,0.67,Yes,
+Agency C,Division C3,Account 18,000-555-0118,C104,AI Max,Brand controls set,20,0,0,0,Agency C,0.83,No,Add brand inclusions and exclusions
+Agency C,Division C3,Account 18,000-555-0118,C105,Demand Gen,Both image and video assets,30,1,1,0,Agency B,1.0,Yes,
+Agency C,Division C3,Account 18,000-555-0118,C105,Demand Gen,Enhanced conversions on,25,0,0,0,Agency B,1.0,No,Set up enhanced conversions
+Agency C,Division C3,Account 18,000-555-0118,C105,Demand Gen,Budget large enough to learn,25,0,0,0,Agency A,0.83,No,Raise the budget or combine small campaigns
+Agency C,Division C3,Account 18,000-555-0118,C105,Demand Gen,Lookalike segments used,20,1,1,1,Agency B,0.83,Yes,
+Agency C,Division C3,Account 18,000-555-0118,C106,Performance Max,All asset types filled,30,1,1,1,Agency A,0.83,Yes,
+Agency C,Division C3,Account 18,000-555-0118,C106,Performance Max,Conversion values tracked,30,1,1,1,Agency A,0.83,Yes,
+Agency C,Division C3,Account 18,000-555-0118,C106,Performance Max,Audience signals added,25,0,0,0,Agency A,0.67,No,Add customer lists and custom segments as signals
+Agency C,Division C3,Account 18,000-555-0118,C106,Performance Max,Brand exclusions reviewed,15,0,0,0,Agency D,0.83,No,Decide whether brand searches should be excluded
+Agency C,Division C3,Account 18,000-555-0118,C107,App,App conversion tracking linked,35,0,0,0,Agency A,0.83,No,Link Firebase or an app attribution partner
+Agency C,Division C3,Account 18,000-555-0118,C107,App,Bidding to in-app actions,30,1,1,0,Agency B,0.83,Yes,
+Agency C,Division C3,Account 18,000-555-0118,C107,App,All asset types filled,20,1,1,0,Agency C,0.83,Yes,
+Agency C,Division C3,Account 18,000-555-0118,C107,App,Deep links set up,15,0,0,0,Agency C,0.67,No,Set up deep links so ads open the right app screen
+Agency C,Division C3,Account 18,000-555-0118,C108,CMN,Product feed connected,35,1,1,1,Agency D,0.83,Yes,
+Agency C,Division C3,Account 18,000-555-0118,C108,CMN,Sales measured back to ads,30,1,1,0,Agency B,0.5,Yes,
+Agency C,Division C3,Account 18,000-555-0118,C108,CMN,Retailer audiences used,20,1,1,1,Agency B,0.83,Yes,
+Agency C,Division C3,Account 18,000-555-0118,C108,CMN,Product titles and images complete,15,0,0,0,Agency B,0.83,No,Fill the missing titles and images in the feed
+Agency D,Division D1,Account 19,000-555-0119,C109,Search,Broad match with Smart Bidding,35,1,1,1,Agency B,0.83,Yes,
+Agency D,Division D1,Account 19,000-555-0119,C109,Search,Value-based bidding,30,1,1,1,Agency B,1.0,Yes,
+Agency D,Division D1,Account 19,000-555-0119,C109,Search,Responsive search ads rated Good or better,20,1,1,1,Agency A,1.0,Yes,
+Agency D,Division D1,Account 19,000-555-0119,C109,Search,Sitelinks and callouts and images,15,0,0,0,Agency A,0.83,No,Add the missing ad assets
+Agency D,Division D1,Account 19,000-555-0119,C110,AI Max,Search term matching on,35,1,1,1,Agency A,1.0,Yes,
+Agency D,Division D1,Account 19,000-555-0119,C110,AI Max,Text customization on,25,0,0,0,Agency A,0.83,No,Turn it on and check the generated text
+Agency D,Division D1,Account 19,000-555-0119,C110,AI Max,Final URL expansion on,20,1,1,1,Agency B,0.67,Yes,
+Agency D,Division D1,Account 19,000-555-0119,C110,AI Max,Brand controls set,20,0,0,0,Agency C,0.83,No,Add brand inclusions and exclusions
+Agency D,Division D1,Account 19,000-555-0119,C111,Demand Gen,Both image and video assets,30,1,1,1,Agency B,1.0,Yes,
+Agency D,Division D1,Account 19,000-555-0119,C111,Demand Gen,Enhanced conversions on,25,1,1,1,Agency B,1.0,Yes,
+Agency D,Division D1,Account 19,000-555-0119,C111,Demand Gen,Budget large enough to learn,25,1,1,1,Agency A,0.83,Yes,
+Agency D,Division D1,Account 19,000-555-0119,C111,Demand Gen,Lookalike segments used,20,0,0,0,Agency B,0.83,No,Build a lookalike from the best customer list
+Agency D,Division D1,Account 19,000-555-0119,C112,Performance Max,All asset types filled,30,1,1,1,Agency A,0.83,Yes,
+Agency D,Division D1,Account 19,000-555-0119,C112,Performance Max,Conversion values tracked,30,0,0,1,Agency A,0.83,No,Send a value with every conversion
+Agency D,Division D1,Account 19,000-555-0119,C112,Performance Max,Audience signals added,25,1,1,1,Agency A,0.67,Yes,
+Agency D,Division D1,Account 19,000-555-0119,C112,Performance Max,Brand exclusions reviewed,15,1,1,1,Agency D,0.83,Yes,
+Agency D,Division D1,Account 19,000-555-0119,C113,App,App conversion tracking linked,35,1,1,1,Agency A,0.83,Yes,
+Agency D,Division D1,Account 19,000-555-0119,C113,App,Bidding to in-app actions,30,0,0,0,Agency B,0.83,No,Move from install bidding to in-app action bidding
+Agency D,Division D1,Account 19,000-555-0119,C113,App,All asset types filled,20,1,1,1,Agency C,0.83,Yes,
+Agency D,Division D1,Account 19,000-555-0119,C113,App,Deep links set up,15,1,1,1,Agency C,0.67,Yes,
+Agency D,Division D1,Account 19,000-555-0119,C114,CMN,Product feed connected,35,1,1,0,Agency D,0.83,Yes,
+Agency D,Division D1,Account 19,000-555-0119,C114,CMN,Sales measured back to ads,30,1,1,1,Agency B,0.5,Yes,
+Agency D,Division D1,Account 19,000-555-0119,C114,CMN,Retailer audiences used,20,1,1,1,Agency B,0.83,Yes,
+Agency D,Division D1,Account 19,000-555-0119,C114,CMN,Product titles and images complete,15,1,1,1,Agency B,0.83,Yes,
+Agency D,Division D1,Account 20,000-555-0120,C115,Search,Broad match with Smart Bidding,35,1,1,1,Agency B,0.83,Yes,
+Agency D,Division D1,Account 20,000-555-0120,C115,Search,Value-based bidding,30,1,1,1,Agency B,1.0,Yes,
+Agency D,Division D1,Account 20,000-555-0120,C115,Search,Responsive search ads rated Good or better,20,1,1,1,Agency A,1.0,Yes,
+Agency D,Division D1,Account 20,000-555-0120,C115,Search,Sitelinks and callouts and images,15,1,1,1,Agency A,0.83,Yes,
+Agency D,Division D1,Account 20,000-555-0120,C116,AI Max,Search term matching on,35,1,1,1,Agency A,1.0,Yes,
+Agency D,Division D1,Account 20,000-555-0120,C116,AI Max,Text customization on,25,1,1,1,Agency A,0.83,Yes,
+Agency D,Division D1,Account 20,000-555-0120,C116,AI Max,Final URL expansion on,20,1,0,0,Agency B,0.67,Yes,
+Agency D,Division D1,Account 20,000-555-0120,C116,AI Max,Brand controls set,20,0,0,0,Agency C,0.83,No,Add brand inclusions and exclusions
+Agency D,Division D1,Account 20,000-555-0120,C117,Demand Gen,Both image and video assets,30,0,0,0,Agency B,1.0,No,Add the missing format
+Agency D,Division D1,Account 20,000-555-0120,C117,Demand Gen,Enhanced conversions on,25,1,1,1,Agency B,1.0,Yes,
+Agency D,Division D1,Account 20,000-555-0120,C117,Demand Gen,Budget large enough to learn,25,1,1,1,Agency A,0.83,Yes,
+Agency D,Division D1,Account 20,000-555-0120,C117,Demand Gen,Lookalike segments used,20,1,1,1,Agency B,0.83,Yes,
+Agency D,Division D1,Account 20,000-555-0120,C118,Performance Max,All asset types filled,30,0,0,0,Agency A,0.83,No,Add the missing text or image or video assets
+Agency D,Division D1,Account 20,000-555-0120,C118,Performance Max,Conversion values tracked,30,1,1,1,Agency A,0.83,Yes,
+Agency D,Division D1,Account 20,000-555-0120,C118,Performance Max,Audience signals added,25,0,0,0,Agency A,0.67,No,Add customer lists and custom segments as signals
+Agency D,Division D1,Account 20,000-555-0120,C118,Performance Max,Brand exclusions reviewed,15,1,1,1,Agency D,0.83,Yes,
+Agency D,Division D1,Account 20,000-555-0120,C119,App,App conversion tracking linked,35,0,0,1,Agency A,0.83,No,Link Firebase or an app attribution partner
+Agency D,Division D1,Account 20,000-555-0120,C119,App,Bidding to in-app actions,30,0,0,0,Agency B,0.83,No,Move from install bidding to in-app action bidding
+Agency D,Division D1,Account 20,000-555-0120,C119,App,All asset types filled,20,0,0,0,Agency C,0.83,No,Add the missing text or image or video assets
+Agency D,Division D1,Account 20,000-555-0120,C119,App,Deep links set up,15,1,1,1,Agency C,0.67,Yes,
+Agency D,Division D1,Account 20,000-555-0120,C120,CMN,Product feed connected,35,1,1,1,Agency D,0.83,Yes,
+Agency D,Division D1,Account 20,000-555-0120,C120,CMN,Sales measured back to ads,30,1,1,1,Agency B,0.5,Yes,
+Agency D,Division D1,Account 20,000-555-0120,C120,CMN,Retailer audiences used,20,0,0,0,Agency B,0.83,No,Add the retailer's shopper audiences
+Agency D,Division D1,Account 20,000-555-0120,C120,CMN,Product titles and images complete,15,1,1,1,Agency B,0.83,Yes,
+Agency D,Division D2,Account 21,000-555-0121,C121,Search,Broad match with Smart Bidding,35,1,1,0,Agency B,0.83,Yes,
+Agency D,Division D2,Account 21,000-555-0121,C121,Search,Value-based bidding,30,1,1,1,Agency B,1.0,Yes,
+Agency D,Division D2,Account 21,000-555-0121,C121,Search,Responsive search ads rated Good or better,20,1,1,1,Agency A,1.0,Yes,
+Agency D,Division D2,Account 21,000-555-0121,C121,Search,Sitelinks and callouts and images,15,0,0,0,Agency A,0.83,No,Add the missing ad assets
+Agency D,Division D2,Account 21,000-555-0121,C122,AI Max,Search term matching on,35,0,0,0,Agency A,1.0,No,Turn it on in an experiment and review search terms weekly
+Agency D,Division D2,Account 21,000-555-0121,C122,AI Max,Text customization on,25,1,1,1,Agency A,0.83,Yes,
+Agency D,Division D2,Account 21,000-555-0121,C122,AI Max,Final URL expansion on,20,0,0,0,Agency B,0.67,No,Turn it on and exclude pages that should not show
+Agency D,Division D2,Account 21,000-555-0121,C122,AI Max,Brand controls set,20,0,0,0,Agency C,0.83,No,Add brand inclusions and exclusions
+Agency D,Division D2,Account 21,000-555-0121,C123,Demand Gen,Both image and video assets,30,1,1,1,Agency B,1.0,Yes,
+Agency D,Division D2,Account 21,000-555-0121,C123,Demand Gen,Enhanced conversions on,25,0,0,0,Agency B,1.0,No,Set up enhanced conversions
+Agency D,Division D2,Account 21,000-555-0121,C123,Demand Gen,Budget large enough to learn,25,0,0,0,Agency A,0.83,No,Raise the budget or combine small campaigns
+Agency D,Division D2,Account 21,000-555-0121,C123,Demand Gen,Lookalike segments used,20,0,0,0,Agency B,0.83,No,Build a lookalike from the best customer list
+Agency D,Division D2,Account 21,000-555-0121,C124,Performance Max,All asset types filled,30,1,1,1,Agency A,0.83,Yes,
+Agency D,Division D2,Account 21,000-555-0121,C124,Performance Max,Conversion values tracked,30,1,1,1,Agency A,0.83,Yes,
+Agency D,Division D2,Account 21,000-555-0121,C124,Performance Max,Audience signals added,25,1,1,1,Agency A,0.67,Yes,
+Agency D,Division D2,Account 21,000-555-0121,C124,Performance Max,Brand exclusions reviewed,15,1,1,1,Agency D,0.83,Yes,
+Agency D,Division D2,Account 21,000-555-0121,C125,App,App conversion tracking linked,35,1,1,1,Agency A,0.83,Yes,
+Agency D,Division D2,Account 21,000-555-0121,C125,App,Bidding to in-app actions,30,0,0,0,Agency B,0.83,No,Move from install bidding to in-app action bidding
+Agency D,Division D2,Account 21,000-555-0121,C125,App,All asset types filled,20,0,0,0,Agency C,0.83,No,Add the missing text or image or video assets
+Agency D,Division D2,Account 21,000-555-0121,C125,App,Deep links set up,15,0,0,0,Agency C,0.67,No,Set up deep links so ads open the right app screen
+Agency D,Division D2,Account 21,000-555-0121,C126,CMN,Product feed connected,35,1,1,1,Agency D,0.83,Yes,
+Agency D,Division D2,Account 21,000-555-0121,C126,CMN,Sales measured back to ads,30,1,1,1,Agency B,0.5,Yes,
+Agency D,Division D2,Account 21,000-555-0121,C126,CMN,Retailer audiences used,20,1,1,1,Agency B,0.83,Yes,
+Agency D,Division D2,Account 21,000-555-0121,C126,CMN,Product titles and images complete,15,1,1,1,Agency B,0.83,Yes,
+Agency D,Division D2,Account 22,000-555-0122,C127,Search,Broad match with Smart Bidding,35,0,0,0,Agency B,0.83,No,Test broad match in an experiment with Smart Bidding on
+Agency D,Division D2,Account 22,000-555-0122,C127,Search,Value-based bidding,30,0,0,1,Agency B,1.0,No,Send conversion values and test Target ROAS
+Agency D,Division D2,Account 22,000-555-0122,C127,Search,Responsive search ads rated Good or better,20,1,1,1,Agency A,1.0,Yes,
+Agency D,Division D2,Account 22,000-555-0122,C127,Search,Sitelinks and callouts and images,15,1,1,1,Agency A,0.83,Yes,
+Agency D,Division D2,Account 22,000-555-0122,C128,AI Max,Search term matching on,35,0,0,0,Agency A,1.0,No,Turn it on in an experiment and review search terms weekly
+Agency D,Division D2,Account 22,000-555-0122,C128,AI Max,Text customization on,25,0,0,0,Agency A,0.83,No,Turn it on and check the generated text
+Agency D,Division D2,Account 22,000-555-0122,C128,AI Max,Final URL expansion on,20,1,1,1,Agency B,0.67,Yes,
+Agency D,Division D2,Account 22,000-555-0122,C128,AI Max,Brand controls set,20,0,0,0,Agency C,0.83,No,Add brand inclusions and exclusions
+Agency D,Division D2,Account 22,000-555-0122,C129,Demand Gen,Both image and video assets,30,1,1,1,Agency B,1.0,Yes,
+Agency D,Division D2,Account 22,000-555-0122,C129,Demand Gen,Enhanced conversions on,25,1,1,1,Agency B,1.0,Yes,
+Agency D,Division D2,Account 22,000-555-0122,C129,Demand Gen,Budget large enough to learn,25,0,0,0,Agency A,0.83,No,Raise the budget or combine small campaigns
+Agency D,Division D2,Account 22,000-555-0122,C129,Demand Gen,Lookalike segments used,20,1,1,1,Agency B,0.83,Yes,
+Agency D,Division D2,Account 22,000-555-0122,C130,Performance Max,All asset types filled,30,0,0,0,Agency A,0.83,No,Add the missing text or image or video assets
+Agency D,Division D2,Account 22,000-555-0122,C130,Performance Max,Conversion values tracked,30,0,0,0,Agency A,0.83,No,Send a value with every conversion
+Agency D,Division D2,Account 22,000-555-0122,C130,Performance Max,Audience signals added,25,0,0,0,Agency A,0.67,No,Add customer lists and custom segments as signals
+Agency D,Division D2,Account 22,000-555-0122,C130,Performance Max,Brand exclusions reviewed,15,1,1,1,Agency D,0.83,Yes,
+Agency D,Division D2,Account 22,000-555-0122,C131,App,App conversion tracking linked,35,1,1,1,Agency A,0.83,Yes,
+Agency D,Division D2,Account 22,000-555-0122,C131,App,Bidding to in-app actions,30,0,1,1,Agency B,0.83,No,Move from install bidding to in-app action bidding
+Agency D,Division D2,Account 22,000-555-0122,C131,App,All asset types filled,20,1,1,1,Agency C,0.83,Yes,
+Agency D,Division D2,Account 22,000-555-0122,C131,App,Deep links set up,15,0,0,0,Agency C,0.67,No,Set up deep links so ads open the right app screen
+Agency D,Division D2,Account 22,000-555-0122,C132,CMN,Product feed connected,35,1,1,0,Agency D,0.83,Yes,
+Agency D,Division D2,Account 22,000-555-0122,C132,CMN,Sales measured back to ads,30,0,0,0,Agency B,0.5,No,Link retailer sales data to the campaign
+Agency D,Division D2,Account 22,000-555-0122,C132,CMN,Retailer audiences used,20,1,1,1,Agency B,0.83,Yes,
+Agency D,Division D2,Account 22,000-555-0122,C132,CMN,Product titles and images complete,15,1,1,1,Agency B,0.83,Yes,
+Agency D,Division D3,Account 23,000-555-0123,C133,Search,Broad match with Smart Bidding,35,1,1,0,Agency B,0.83,Yes,
+Agency D,Division D3,Account 23,000-555-0123,C133,Search,Value-based bidding,30,1,1,1,Agency B,1.0,Yes,
+Agency D,Division D3,Account 23,000-555-0123,C133,Search,Responsive search ads rated Good or better,20,1,1,1,Agency A,1.0,Yes,
+Agency D,Division D3,Account 23,000-555-0123,C133,Search,Sitelinks and callouts and images,15,1,1,1,Agency A,0.83,Yes,
+Agency D,Division D3,Account 23,000-555-0123,C134,AI Max,Search term matching on,35,0,0,0,Agency A,1.0,No,Turn it on in an experiment and review search terms weekly
+Agency D,Division D3,Account 23,000-555-0123,C134,AI Max,Text customization on,25,0,0,0,Agency A,0.83,No,Turn it on and check the generated text
+Agency D,Division D3,Account 23,000-555-0123,C134,AI Max,Final URL expansion on,20,0,0,0,Agency B,0.67,No,Turn it on and exclude pages that should not show
+Agency D,Division D3,Account 23,000-555-0123,C134,AI Max,Brand controls set,20,1,1,1,Agency C,0.83,Yes,
+Agency D,Division D3,Account 23,000-555-0123,C135,Demand Gen,Both image and video assets,30,1,1,1,Agency B,1.0,Yes,
+Agency D,Division D3,Account 23,000-555-0123,C135,Demand Gen,Enhanced conversions on,25,1,1,1,Agency B,1.0,Yes,
+Agency D,Division D3,Account 23,000-555-0123,C135,Demand Gen,Budget large enough to learn,25,1,1,1,Agency A,0.83,Yes,
+Agency D,Division D3,Account 23,000-555-0123,C135,Demand Gen,Lookalike segments used,20,0,0,0,Agency B,0.83,No,Build a lookalike from the best customer list
+Agency D,Division D3,Account 23,000-555-0123,C136,Performance Max,All asset types filled,30,1,1,1,Agency A,0.83,Yes,
+Agency D,Division D3,Account 23,000-555-0123,C136,Performance Max,Conversion values tracked,30,0,0,0,Agency A,0.83,No,Send a value with every conversion
+Agency D,Division D3,Account 23,000-555-0123,C136,Performance Max,Audience signals added,25,1,1,1,Agency A,0.67,Yes,
+Agency D,Division D3,Account 23,000-555-0123,C136,Performance Max,Brand exclusions reviewed,15,0,0,0,Agency D,0.83,No,Decide whether brand searches should be excluded
+Agency D,Division D3,Account 23,000-555-0123,C137,App,App conversion tracking linked,35,0,0,0,Agency A,0.83,No,Link Firebase or an app attribution partner
+Agency D,Division D3,Account 23,000-555-0123,C137,App,Bidding to in-app actions,30,0,0,0,Agency B,0.83,No,Move from install bidding to in-app action bidding
+Agency D,Division D3,Account 23,000-555-0123,C137,App,All asset types filled,20,0,0,0,Agency C,0.83,No,Add the missing text or image or video assets
+Agency D,Division D3,Account 23,000-555-0123,C137,App,Deep links set up,15,1,1,1,Agency C,0.67,Yes,
+Agency D,Division D3,Account 23,000-555-0123,C138,CMN,Product feed connected,35,0,0,0,Agency D,0.83,No,Connect the retailer product feed
+Agency D,Division D3,Account 23,000-555-0123,C138,CMN,Sales measured back to ads,30,0,0,0,Agency B,0.5,No,Link retailer sales data to the campaign
+Agency D,Division D3,Account 23,000-555-0123,C138,CMN,Retailer audiences used,20,0,0,0,Agency B,0.83,No,Add the retailer's shopper audiences
+Agency D,Division D3,Account 23,000-555-0123,C138,CMN,Product titles and images complete,15,0,0,0,Agency B,0.83,No,Fill the missing titles and images in the feed
+Agency D,Division D3,Account 24,000-555-0124,C139,Search,Broad match with Smart Bidding,35,1,1,0,Agency B,0.83,Yes,
+Agency D,Division D3,Account 24,000-555-0124,C139,Search,Value-based bidding,30,1,1,0,Agency B,1.0,Yes,
+Agency D,Division D3,Account 24,000-555-0124,C139,Search,Responsive search ads rated Good or better,20,1,1,1,Agency A,1.0,Yes,
+Agency D,Division D3,Account 24,000-555-0124,C139,Search,Sitelinks and callouts and images,15,1,1,1,Agency A,0.83,Yes,
+Agency D,Division D3,Account 24,000-555-0124,C140,AI Max,Search term matching on,35,1,1,1,Agency A,1.0,Yes,
+Agency D,Division D3,Account 24,000-555-0124,C140,AI Max,Text customization on,25,0,0,0,Agency A,0.83,No,Turn it on and check the generated text
+Agency D,Division D3,Account 24,000-555-0124,C140,AI Max,Final URL expansion on,20,0,0,0,Agency B,0.67,No,Turn it on and exclude pages that should not show
+Agency D,Division D3,Account 24,000-555-0124,C140,AI Max,Brand controls set,20,1,1,1,Agency C,0.83,Yes,
+Agency D,Division D3,Account 24,000-555-0124,C141,Demand Gen,Both image and video assets,30,0,0,0,Agency B,1.0,No,Add the missing format
+Agency D,Division D3,Account 24,000-555-0124,C141,Demand Gen,Enhanced conversions on,25,1,1,1,Agency B,1.0,Yes,
+Agency D,Division D3,Account 24,000-555-0124,C141,Demand Gen,Budget large enough to learn,25,0,0,0,Agency A,0.83,No,Raise the budget or combine small campaigns
+Agency D,Division D3,Account 24,000-555-0124,C141,Demand Gen,Lookalike segments used,20,0,0,0,Agency B,0.83,No,Build a lookalike from the best customer list
+Agency D,Division D3,Account 24,000-555-0124,C142,Performance Max,All asset types filled,30,0,0,0,Agency A,0.83,No,Add the missing text or image or video assets
+Agency D,Division D3,Account 24,000-555-0124,C142,Performance Max,Conversion values tracked,30,1,1,1,Agency A,0.83,Yes,
+Agency D,Division D3,Account 24,000-555-0124,C142,Performance Max,Audience signals added,25,0,0,0,Agency A,0.67,No,Add customer lists and custom segments as signals
+Agency D,Division D3,Account 24,000-555-0124,C142,Performance Max,Brand exclusions reviewed,15,1,1,1,Agency D,0.83,Yes,
+Agency D,Division D3,Account 24,000-555-0124,C143,App,App conversion tracking linked,35,1,1,1,Agency A,0.83,Yes,
+Agency D,Division D3,Account 24,000-555-0124,C143,App,Bidding to in-app actions,30,0,0,0,Agency B,0.83,No,Move from install bidding to in-app action bidding
+Agency D,Division D3,Account 24,000-555-0124,C143,App,All asset types filled,20,1,1,0,Agency C,0.83,Yes,
+Agency D,Division D3,Account 24,000-555-0124,C143,App,Deep links set up,15,0,0,0,Agency C,0.67,No,Set up deep links so ads open the right app screen
+Agency D,Division D3,Account 24,000-555-0124,C144,CMN,Product feed connected,35,1,1,1,Agency D,0.83,Yes,
+Agency D,Division D3,Account 24,000-555-0124,C144,CMN,Sales measured back to ads,30,0,0,0,Agency B,0.5,No,Link retailer sales data to the campaign
+Agency D,Division D3,Account 24,000-555-0124,C144,CMN,Retailer audiences used,20,0,0,0,Agency B,0.83,No,Add the retailer's shopper audiences
+Agency D,Division D3,Account 24,000-555-0124,C144,CMN,Product titles and images complete,15,1,1,1,Agency B,0.83,Yes,

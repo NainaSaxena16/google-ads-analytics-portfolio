@@ -1,0 +1,145 @@
+agency,division,account,product,weekly_spend,roas,level,next_step,why
+Agency C,Division C1,Account 13,Search,948165.0,5.69,1,Raise the budget,"Ads miss 13% of searches because the budget ends, and the return is above average"
+Agency D,Division D1,Account 19,Search,782403.0,6.03,1,Raise the budget,"Ads miss 19% of searches because the budget ends, and the return is above average"
+Agency D,Division D1,Account 19,Performance Max,755773.0,4.83,1,Send a value with every conversion,Without values it cannot tell a big order from a small one
+Agency D,Division D1,Account 20,Performance Max,666419.0,5.95,1,Add a video and more images,"Both are missing, so fewer places can show the ad"
+Agency B,Division B2,Account 10,Search,657106.0,4.94,1,Improve the ads before adding budget,Ads miss 23% of searches because other ads rank higher
+Agency B,Division B2,Account 10,Performance Max,631104.0,4.4,1,Add a video and more images,"Both are missing, so fewer places can show the ad"
+Agency B,Division B1,Account 08,Performance Max,512840.0,4.47,1,Send a value with every conversion,Without values it cannot tell a big order from a small one
+Agency A,Division A1,Account 02,Performance Max,508427.0,4.19,1,Add a video,"It is missing, and YouTube gets only 3% of the spend"
+Agency C,Division C1,Account 13,Performance Max,482321.0,4.84,1,Send a value with every conversion,Without values it cannot tell a big order from a small one
+Agency D,Division D3,Account 23,Performance Max,466629.0,4.1,1,Send a value with every conversion,Without values it cannot tell a big order from a small one
+Agency C,Division C2,Account 16,Demand Gen,463991.0,2.19,1,Join 25 campaigns into 13,Each one can pay for only 5 conversions a day. Google suggests a budget for 10
+Agency C,Division C3,Account 17,Performance Max,412536.0,4.57,1,Add a video,"It is missing, and YouTube gets only 5% of the spend"
+Agency B,Division B1,Account 08,App,402725.0,2.52,1,Link Firebase or a tracking partner,Without it nobody can trust the numbers after the install
+Agency B,Division B2,Account 09,Search,402688.0,6.27,1,Improve the ads before adding budget,Ads miss 23% of searches because other ads rank higher
+Agency C,Division C3,Account 18,Search,354299.0,3.66,1,Improve the ads before adding budget,Ads miss 31% of searches because other ads rank higher
+Agency C,Division C3,Account 17,Search,351254.0,6.82,1,Raise the budget,"Ads miss 23% of searches because the budget ends, and the return is above average"
+Agency B,Division B2,Account 10,Demand Gen,341556.0,2.59,1,Join 32 campaigns into 11,Each one can pay for only 3 conversions a day. Google suggests a budget for 10
+Agency D,Division D1,Account 20,Search,337646.0,6.13,1,Raise the budget,"Ads miss 14% of searches because the budget ends, and the return is above average"
+Agency B,Division B3,Account 12,AI Max,312812.0,6.11,1,Read the search terms and set brand controls,12% of the spend goes to searches that do not fit
+Agency C,Division C1,Account 13,Demand Gen,309113.0,2.65,1,Join 21 campaigns into 10,Each one can pay for only 5 conversions a day. Google suggests a budget for 10
+Agency D,Division D3,Account 24,Performance Max,302121.0,4.91,1,Add more images,"Image sizes are missing, so fewer places can show the ad"
+Agency D,Division D1,Account 19,AI Max,299544.0,4.49,1,Read the search terms and set brand controls,19% of the spend goes to searches that do not fit
+Agency D,Division D1,Account 20,App,290670.0,1.89,1,Link Firebase or a tracking partner,Without it nobody can trust the numbers after the install
+Agency C,Division C2,Account 16,CMN,285905.0,3.29,1,Connect the product feed,"The list is kept by hand, so prices and stock get old"
+Agency B,Division B1,Account 07,Demand Gen,280419.0,3.26,1,Join 38 campaigns into 11,Each one can pay for only 3 conversions a day. Google suggests a budget for 10
+Agency D,Division D1,Account 20,AI Max,276526.0,4.37,1,Read the search terms and set brand controls,10% of the spend goes to searches that do not fit
+Agency C,Division C2,Account 16,App,269570.0,3.95,1,"Bid for the key action, not for installs",Only 11 of 100 installs lead to a key action
+Agency A,Division A3,Account 05,App,263745.0,3.38,1,Link Firebase or a tracking partner,Without it nobody can trust the numbers after the install
+Agency B,Division B2,Account 10,App,254760.0,2.43,1,Link Firebase or a tracking partner,Without it nobody can trust the numbers after the install
+Agency A,Division A1,Account 02,CMN,240466.0,3.4,1,Connect the product feed,"The list is kept by hand, so prices and stock get old"
+Agency A,Division A2,Account 03,App,229929.0,2.54,1,"Bid for the key action, not for installs",Only 16 of 100 installs lead to a key action
+Agency C,Division C1,Account 13,App,229122.0,2.94,1,Link Firebase or a tracking partner,Without it nobody can trust the numbers after the install
+Agency B,Division B1,Account 07,App,223375.0,3.52,1,Link Firebase or a tracking partner,Without it nobody can trust the numbers after the install
+Agency A,Division A2,Account 03,Demand Gen,221770.0,2.6,1,Join 12 campaigns into 7,Each one can pay for only 6 conversions a day. Google suggests a budget for 10
+Agency A,Division A2,Account 04,CMN,219592.0,3.66,1,Connect the product feed,"The list is kept by hand, so prices and stock get old"
+Agency C,Division C3,Account 18,AI Max,213084.0,3.58,1,Read the search terms and set brand controls,19% of the spend goes to searches that do not fit
+Agency D,Division D2,Account 21,Demand Gen,212267.0,2.51,1,Join 15 campaigns into 6,Each one can pay for only 4 conversions a day. Google suggests a budget for 10
+Agency C,Division C3,Account 18,App,198786.0,3.89,1,Link Firebase or a tracking partner,Without it nobody can trust the numbers after the install
+Agency D,Division D1,Account 19,App,196638.0,2.89,1,"Bid for the key action, not for installs",Only 12 of 100 installs lead to a key action
+Agency C,Division C2,Account 15,Search,192908.0,3.22,1,Improve the ads before adding budget,Ads miss 22% of searches because other ads rank higher
+Agency C,Division C1,Account 14,Performance Max,180131.0,5.4,1,Add a video,"It is missing, and YouTube gets only 6% of the spend"
+Agency D,Division D2,Account 21,App,178953.0,2.32,1,"Bid for the key action, not for installs",Only 16 of 100 installs lead to a key action
+Agency B,Division B3,Account 11,Demand Gen,172085.0,2.69,1,Join 11 campaigns into 6,Each one can pay for only 5 conversions a day. Google suggests a budget for 10
+Agency C,Division C3,Account 18,Demand Gen,169386.0,2.61,1,Join 8 campaigns into 5,Each one can pay for only 7 conversions a day. Google suggests a budget for 10
+Agency B,Division B3,Account 11,CMN,164480.0,3.34,1,Connect the product feed,"The list is kept by hand, so prices and stock get old"
+Agency B,Division B1,Account 07,CMN,163784.0,2.6,1,Connect the product feed,"The list is kept by hand, so prices and stock get old"
+Agency D,Division D2,Account 22,Performance Max,162998.0,4.29,1,Add a video,"It is missing, and YouTube gets only 3% of the spend"
+Agency D,Division D3,Account 24,Demand Gen,159862.0,2.2,1,Join 7 campaigns into 4,Each one can pay for only 6 conversions a day. Google suggests a budget for 10
+Agency D,Division D3,Account 23,CMN,153157.0,2.23,1,Connect the product feed,"The list is kept by hand, so prices and stock get old"
+Agency B,Division B2,Account 09,CMN,146468.0,4.46,1,Connect the product feed,"The list is kept by hand, so prices and stock get old"
+Agency D,Division D3,Account 23,App,138409.0,3.12,1,Link Firebase or a tracking partner,Without it nobody can trust the numbers after the install
+Agency C,Division C3,Account 17,App,127263.0,4.06,1,"Bid for the key action, not for installs",Only 13 of 100 installs lead to a key action
+Agency D,Division D2,Account 22,Demand Gen,124324.0,2.79,1,Join 11 campaigns into 4,Each one can pay for only 4 conversions a day. Google suggests a budget for 10
+Agency C,Division C2,Account 15,App,122836.0,3.44,1,Link Firebase or a tracking partner,Without it nobody can trust the numbers after the install
+Agency A,Division A3,Account 06,AI Max,113459.0,5.39,1,Read the search terms and set brand controls,19% of the spend goes to searches that do not fit
+Agency C,Division C1,Account 14,App,108988.0,3.51,1,Link Firebase or a tracking partner,Without it nobody can trust the numbers after the install
+Agency A,Division A3,Account 06,CMN,105075.0,3.64,1,Repair the products that cannot show,"163 of 491 products have no title or image, or no stock"
+Agency A,Division A1,Account 01,App,98384.0,2.44,1,"Bid for the key action, not for installs",Only 18 of 100 installs lead to a key action
+Agency C,Division C3,Account 18,CMN,94278.0,5.23,1,Repair the products that cannot show,"101 of 382 products have no title or image, or no stock"
+Agency D,Division D3,Account 24,App,90939.0,3.23,1,"Bid for the key action, not for installs",Only 16 of 100 installs lead to a key action
+Agency C,Division C2,Account 15,CMN,81792.0,2.46,1,Connect the product feed,"The list is kept by hand, so prices and stock get old"
+Agency C,Division C1,Account 14,CMN,80311.0,3.91,1,Repair the products that cannot show,"211 of 858 products have no title or image, or no stock"
+Agency D,Division D2,Account 22,App,68766.0,2.98,1,"Bid for the key action, not for installs",Only 15 of 100 installs lead to a key action
+Agency A,Division A1,Account 01,CMN,63181.0,4.3,1,Repair the products that cannot show,"147 of 709 products have no title or image, or no stock"
+Agency A,Division A1,Account 01,AI Max,58083.0,5.28,1,Read the search terms and set brand controls,16% of the spend goes to searches that do not fit
+Agency B,Division B3,Account 12,Performance Max,889082.0,5.21,2,Add the customer list as a signal,It has no starting point for who to look for
+Agency B,Division B3,Account 11,Search,521666.0,4.93,2,"Improve the return first, then raise the budget","The budget ends early, but the return is below average"
+Agency D,Division D3,Account 24,Search,485142.0,5.44,2,"Improve the return first, then raise the budget","The budget ends early, but the return is below average"
+Agency B,Division B1,Account 07,Performance Max,437365.0,5.14,2,Add the customer list as a signal,It has no starting point for who to look for
+Agency A,Division A2,Account 03,Search,407779.0,4.89,2,"Improve the return first, then raise the budget","The budget ends early, but the return is below average"
+Agency A,Division A1,Account 02,App,405645.0,2.72,2,Set up deep links,"Ads open the home screen, not the product"
+Agency B,Division B1,Account 08,AI Max,383449.0,4.39,2,Test search term matching in an experiment,"It is off, so AI Max cannot find new searches"
+Agency C,Division C3,Account 18,Performance Max,321061.0,5.84,2,Add the customer list as a signal,It has no starting point for who to look for
+Agency B,Division B3,Account 12,CMN,301043.0,5.54,2,Link the retailer sales data,Sales in the shop are not linked to the ads
+Agency A,Division A2,Account 03,Performance Max,300682.0,4.93,2,Add the customer list as a signal,It has no starting point for who to look for
+Agency C,Division C2,Account 15,Performance Max,298871.0,4.91,2,Add the customer list as a signal,It has no starting point for who to look for
+Agency A,Division A3,Account 05,Demand Gen,297892.0,3.43,2,Add the missing format,It has only images or only videos
+Agency B,Division B2,Account 09,AI Max,244584.0,5.5,2,Test search term matching in an experiment,"It is off, so AI Max cannot find new searches"
+Agency B,Division B3,Account 11,App,244250.0,3.56,2,Set up deep links,"Ads open the home screen, not the product"
+Agency D,Division D1,Account 20,Demand Gen,229867.0,2.66,2,Add the missing format,It has only images or only videos
+Agency B,Division B2,Account 09,App,223344.0,3.42,2,Set up deep links,"Ads open the home screen, not the product"
+Agency B,Division B3,Account 11,AI Max,214298.0,5.72,2,Test search term matching in an experiment,"It is off, so AI Max cannot find new searches"
+Agency A,Division A2,Account 04,App,211541.0,2.49,2,Set up deep links,"Ads open the home screen, not the product"
+Agency A,Division A1,Account 01,Search,209105.0,5.25,2,"Improve the return first, then raise the budget","The budget ends early, but the return is below average"
+Agency C,Division C3,Account 17,AI Max,207043.0,5.16,2,Test search term matching in an experiment,"It is off, so AI Max cannot find new searches"
+Agency A,Division A1,Account 02,Demand Gen,200718.0,3.03,2,Set up enhanced conversions,Some sales are not counted without them
+Agency A,Division A1,Account 01,Performance Max,199575.0,5.23,2,Add the customer list as a signal,It has no starting point for who to look for
+Agency B,Division B2,Account 10,AI Max,195081.0,3.47,2,Test search term matching in an experiment,"It is off, so AI Max cannot find new searches"
+Agency C,Division C3,Account 17,Demand Gen,189588.0,3.36,2,Add the missing format,It has only images or only videos
+Agency D,Division D3,Account 23,AI Max,186446.0,3.94,2,Test search term matching in an experiment,"It is off, so AI Max cannot find new searches"
+Agency D,Division D2,Account 21,AI Max,183265.0,3.97,2,Test search term matching in an experiment,"It is off, so AI Max cannot find new searches"
+Agency C,Division C2,Account 15,Demand Gen,159347.0,2.63,2,Set up enhanced conversions,Some sales are not counted without them
+Agency C,Division C3,Account 17,CMN,118895.0,4.8,2,Link the retailer sales data,Sales in the shop are not linked to the ads
+Agency A,Division A3,Account 05,CMN,115164.0,4.32,2,Link the retailer sales data,Sales in the shop are not linked to the ads
+Agency D,Division D2,Account 22,AI Max,106738.0,4.34,2,Test search term matching in an experiment,"It is off, so AI Max cannot find new searches"
+Agency D,Division D3,Account 24,CMN,89840.0,3.07,2,Link the retailer sales data,Sales in the shop are not linked to the ads
+Agency A,Division A1,Account 01,Demand Gen,77795.0,3.52,2,Set up enhanced conversions,Some sales are not counted without them
+Agency C,Division C2,Account 15,AI Max,62461.0,4.7,2,Test search term matching in an experiment,"It is off, so AI Max cannot find new searches"
+Agency D,Division D2,Account 22,CMN,59372.0,4.15,2,Link the retailer sales data,Sales in the shop are not linked to the ads
+Agency C,Division C2,Account 16,Performance Max,1046232.0,5.04,3,Keep it as it is,Nothing urgent here
+Agency B,Division B1,Account 08,Search,822661.0,4.68,3,Keep it as it is,Nothing urgent here
+Agency A,Division A1,Account 02,Search,818750.0,5.22,3,Keep it as it is,Nothing urgent here
+Agency D,Division D2,Account 21,Search,698624.0,6.81,3,Keep it as it is,Nothing urgent here
+Agency A,Division A3,Account 05,Performance Max,680345.0,5.96,3,Keep it as it is,Nothing urgent here
+Agency C,Division C2,Account 16,Search,646668.0,5.91,3,Keep it as it is,Nothing urgent here
+Agency A,Division A3,Account 05,Search,571309.0,6.49,3,Keep it as it is,Nothing urgent here
+Agency A,Division A2,Account 04,Search,536088.0,5.74,3,Keep it as it is,Nothing urgent here
+Agency B,Division B3,Account 11,Performance Max,512804.0,6.14,3,Keep it as it is,Nothing urgent here
+Agency B,Division B3,Account 12,Search,507562.0,5.47,3,Keep it as it is,Nothing urgent here
+Agency B,Division B1,Account 08,Demand Gen,455590.0,3.89,3,Keep it as it is,Nothing urgent here
+Agency D,Division D3,Account 23,Search,449899.0,5.63,3,Keep it as it is,Nothing urgent here
+Agency D,Division D2,Account 21,Performance Max,407166.0,4.73,3,Keep it as it is,Nothing urgent here
+Agency D,Division D1,Account 19,Demand Gen,404004.0,3.06,3,Keep it as it is,Nothing urgent here
+Agency C,Division C1,Account 13,AI Max,389873.0,6.09,3,Keep it as it is,Nothing urgent here
+Agency C,Division C2,Account 16,AI Max,379615.0,3.76,3,Keep it as it is,Nothing urgent here
+Agency A,Division A2,Account 04,Performance Max,376805.0,6.38,3,Keep it as it is,Nothing urgent here
+Agency C,Division C1,Account 14,Search,364947.0,6.38,3,Keep it as it is,Nothing urgent here
+Agency A,Division A2,Account 04,Demand Gen,353842.0,3.45,3,Keep it as it is,Nothing urgent here
+Agency B,Division B1,Account 07,Search,345848.0,7.04,3,Keep it as it is,Nothing urgent here
+Agency A,Division A1,Account 02,AI Max,340488.0,5.18,3,Keep it as it is,Nothing urgent here
+Agency C,Division C1,Account 13,CMN,337018.0,4.81,3,Keep it as it is,Nothing urgent here
+Agency A,Division A3,Account 06,Performance Max,333323.0,5.21,3,Keep it as it is,Nothing urgent here
+Agency B,Division B3,Account 12,App,330367.0,2.51,3,Keep it as it is,Nothing urgent here
+Agency B,Division B1,Account 08,CMN,301289.0,4.38,3,Keep it as it is,Nothing urgent here
+Agency B,Division B2,Account 09,Performance Max,297942.0,5.18,3,Keep it as it is,Nothing urgent here
+Agency A,Division A3,Account 05,AI Max,276315.0,4.65,3,Keep it as it is,Nothing urgent here
+Agency D,Division D1,Account 19,CMN,274065.0,4.82,3,Keep it as it is,Nothing urgent here
+Agency B,Division B3,Account 12,Demand Gen,262533.0,2.8,3,Keep it as it is,Nothing urgent here
+Agency B,Division B1,Account 07,AI Max,229104.0,6.7,3,Keep it as it is,Nothing urgent here
+Agency D,Division D2,Account 22,Search,225847.0,5.61,3,Keep it as it is,Nothing urgent here
+Agency D,Division D2,Account 21,CMN,216578.0,5.42,3,Keep it as it is,Nothing urgent here
+Agency A,Division A2,Account 04,AI Max,213070.0,5.74,3,Keep it as it is,Nothing urgent here
+Agency A,Division A3,Account 06,Search,195280.0,4.64,3,Keep it as it is,Nothing urgent here
+Agency A,Division A2,Account 03,CMN,182614.0,4.86,3,Keep it as it is,Nothing urgent here
+Agency B,Division B2,Account 09,Demand Gen,179342.0,2.88,3,Keep it as it is,Nothing urgent here
+Agency B,Division B2,Account 10,CMN,171613.0,5.56,3,Keep it as it is,Nothing urgent here
+Agency D,Division D3,Account 23,Demand Gen,154422.0,3.56,3,Keep it as it is,Nothing urgent here
+Agency D,Division D1,Account 20,CMN,150362.0,3.9,3,Keep it as it is,Nothing urgent here
+Agency A,Division A2,Account 03,AI Max,134006.0,4.76,3,Keep it as it is,Nothing urgent here
+Agency C,Division C1,Account 14,AI Max,125262.0,5.35,3,Keep it as it is,Nothing urgent here
+Agency A,Division A3,Account 06,App,123675.0,3.48,3,Keep it as it is,Nothing urgent here
+Agency A,Division A3,Account 06,Demand Gen,118841.0,4.04,3,Keep it as it is,Nothing urgent here
+Agency D,Division D3,Account 24,AI Max,87311.0,4.0,3,Keep it as it is,Nothing urgent here
+Agency C,Division C1,Account 14,Demand Gen,79356.0,3.72,3,Keep it as it is,Nothing urgent here
