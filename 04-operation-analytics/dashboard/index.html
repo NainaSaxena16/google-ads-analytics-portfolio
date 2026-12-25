@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Operation analytics: live dashboard</title>
+<meta name="description" content="Why a review team got slower, and why a chat app lost weekly users.">
+<meta property="og:title" content="Operation analytics: live dashboard">
+<meta property="og:description" content="Why a review team got slower, and why a chat app lost weekly users.">
+<meta property="og:image" content="https://nainasaxena16.github.io/google-ads-analytics-portfolio/04-operation-analytics/power-bi-1-reviews.jpg">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav role="tablist" aria-label="Report pages">
+  <button role="tab" data-page="reviews">Why reviews got slower</button>
+  <button role="tab" data-page="weekly-users">Why weekly users fell</button>
+</nav>
+<p id="loading">Loading the data…</p>
+
+<section id="reviews" role="tabpanel">
+  <header>
+    <div><h1>The review team slowed down because Arabic jobs take 2.5 times as long</h1>
+    <p>Synthetic data, November 2025. The change starts on 17 November.</p></div>
+    <label>Language <select id="language"></select></label>
+  </header>
+  <div class="cards" id="cards1"></div>
+  <div class="panel" style="margin-bottom:12px"><h2 id="speedTitle">Jobs reviewed per hour of work</h2><div class="chart" id="speed"></div></div>
+  <div class="grid3" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))">
+    <div class="panel"><h2>Average seconds per job</h2><div class="chart" id="seconds"></div></div>
+    <div class="panel"><h2>Share of jobs</h2><div class="chart" id="share"></div></div>
+    <div class="panel"><h2>Skipped jobs</h2><div class="chart" id="skipped"></div></div>
+  </div>
+</section>
+
+<section id="weekly-users" role="tabpanel" hidden>
+  <header>
+    <div><h1>Weekly users fell 12% in one week, and only Android lost users</h1>
+    <p>Synthetic data, 7 July to 2 November 2025. A new Android version went out on 6 October.</p></div>
+    <label>Main device <select id="device"></select></label>
+    <label>Country <select id="country"></select></label>
+  </header>
+  <div class="cards" id="cards2"></div>
+  <div class="grid3">
+    <div class="panel"><h2>Weekly active users</h2><div class="chart" id="active"></div></div>
+    <div class="panel"><h2>Weekly users by main device</h2><div class="chart" id="devices"></div></div>
+    <div class="panel"><h2>E-mail clicks per open by main device</h2><div class="chart" id="clicks"></div></div>
+    <div class="panel"><h2>The Monday e-mail</h2><div class="chart" id="email"></div></div>
+    <div class="panel wide"><h2>Share of new users who came back, by weeks after signup</h2><div class="scroll matrix" tabindex="0"><table id="retention"></table></div></div>
+  </div>
+</section>
+
+<footer>Use the filters, or click a language or device bar. This is the web version of the Power BI report, with the same data and the same measures.
+<a href="../power-bi/operation-analytics.pbix">Power BI file</a> · <a href="https://github.com/NainaSaxena16/google-ads-analytics-portfolio/tree/main/04-operation-analytics">SQL, Excel and notes on GitHub</a></footer>
+</main>
+<script src="charts.js"></script>
+<script>
+start(async () => {
+  const [jobs, users, userWeeks, emails] = await Promise.all(['jobs', 'users', 'user_weeks', 'emails'].map(loadCsv));
+  const unique = (rows, key) => [...new Set(rows.map(r => r[key]))].sort();
+  const languages = unique(jobs, 'language'), devices = unique(users, 'main_device'), countries = unique(users, 'country');
+  const dates = unique(jobs, 'ds'), weeks = unique(userWeeks, 'week');
+  const before = weeks.filter(w => w >= '2025-09-08' && w < '2025-10-06'), after = weeks.filter(w => w >= '2025-10-06');
+  const early = j => j.ds < '2025-11-17', late = j => j.ds >= '2025-11-17';
+  const perHour = rows => divide(3600 * rows.length, sum(rows, 'time_spent'));
+  const seconds = rows => divide(sum(rows, 'time_spent'), rows.length);
+  const skips = rows => divide(rows.filter(j => j.event === 'skip').length, rows.length);
+
+  function drawReviews() {
+    const language = $('language').value, rows = jobs.filter(j => language === 'All' || j.language === language);
+    cards('cards1', [
+      ['Jobs reviewed', whole(rows.length)],
+      ['Jobs per hour, 1 to 16 Nov', fixed(1)(perHour(rows.filter(early)))],
+      ['Jobs per hour, 17 to 30 Nov', fixed(1)(perHour(rows.filter(late)))],
+      ['Skipped jobs', percent(1)(skips(rows))]
+    ]);
+    const daily = dates.map((d, i) => ({ label: dayLabel(d), values: [
+      perHour(rows.filter(j => j.ds === d)),
+      perHour(rows.filter(j => j.ds <= d && j.ds >= dates[Math.max(0, i - 6)]))
+    ] }));
+    const bottom = Math.floor(Math.min(...daily.flatMap(d => d.values.filter(v => v != null))) / 10) * 10;
+    $('speedTitle').textContent = 'Jobs reviewed per hour of work' + (bottom ? ' (the scale starts at ' + bottom + ')' : '');
+    lineChart('speed', daily, [{ name: 'Jobs per hour', color: GREY }, { name: 'Jobs per hour, last 7 days', color: BLUE }], fixed(1), bottom, whole);
+    const parts = languages.map(l => ({ label: l, rows: rows.filter(j => j.language === l) })).filter(p => p.rows.length);
+    const rank = value => parts.map(p => ({ label: p.label, values: value(p.rows) })).sort((a, b) => b.values.at(-1) - a.values.at(-1));
+    columnChart('seconds', rank(r => [seconds(r.filter(early)), seconds(r.filter(late))]), [{ name: '1 to 16 Nov', color: GREY }, { name: '17 to 30 Nov', color: BLUE }], whole, pickLanguage);
+    barChart('share', rank(r => [r.length / rows.length]), [{ name: 'Share of jobs', color: BLUE }], percent(1), pickLanguage);
+    barChart('skipped', rank(r => [skips(r)]), [{ name: 'Skipped jobs', color: BLUE }], percent(1), pickLanguage);
+  }
+
+  function drawUsers() {
+    const device = $('device').value, country = $('country').value;
+    const chosen = new Map(users.filter(u => (device === 'All' || u.main_device === device) && (country === 'All' || u.country === country)).map(u => [u.user_id, u]));
+    const visits = userWeeks.filter(v => chosen.has(v.user_id)), mails = emails.filter(m => chosen.has(m.user_id));
+    const count = rows => new Set(rows.map(v => v.user_id)).size;
+    const active = new Map(weeks.map(w => [w, count(visits.filter(v => v.week === w))]));
+    const average = (rows, list) => { const n = list.map(w => count(rows.filter(v => v.week === w))).filter(Boolean); return n.length ? n.reduce((a, b) => a + b) / n.length : null; };
+    const change = (now, past) => now == null || !past ? null : now / past - 1;
+    const opened = rows => divide(sum(rows, 'opened'), rows.length), clicked = rows => divide(sum(rows, 'clicked'), sum(rows, 'opened'));
+    cards('cards2', [
+      ['Active users, week of 6 Oct', whole(active.get('2025-10-06'))],
+      ['Change from the week before', signed(change(active.get('2025-10-06'), active.get('2025-09-29')))],
+      ['Change after the release', signed(change(average(visits, after), average(visits, before)))],
+      ['E-mails opened', percent(1)(opened(mails))]
+    ]);
+    lineChart('active', weeks.map(w => ({ label: dayLabel(w), values: [active.get(w)] })), [{ name: 'Active users', color: BLUE }], whole, 0);
+    const parts = devices.filter(d => device === 'All' || d === device).map(d => ({
+      label: d, visits: visits.filter(v => chosen.get(v.user_id).main_device === d), mails: mails.filter(m => chosen.get(m.user_id).main_device === d) }));
+    const first = (a, b) => b.values[0] - a.values[0];
+    columnChart('devices', parts.map(p => ({ label: p.label, values: [average(p.visits, before), average(p.visits, after)] })).sort(first),
+      [{ name: '4 weeks before', color: GREY }, { name: '4 weeks after', color: BLUE }], whole, pickDevice);
+    columnChart('clicks', parts.map(p => ({ label: p.label, values: [clicked(p.mails.filter(m => before.includes(m.week))), clicked(p.mails.filter(m => after.includes(m.week)))] })).sort(first),
+      [{ name: '4 weeks before', color: GREY }, { name: '4 weeks after', color: BLUE }], percent(0), pickDevice);
+    lineChart('email', weeks.map(w => { const m = mails.filter(e => e.week === w); return { label: dayLabel(w), values: [opened(m), clicked(m)] }; }),
+      [{ name: 'E-mails opened', color: GREY }, { name: 'Clicks per open', color: BLUE }], percent(0), 0);
+
+    // Retention: people who signed up in one week and were active 1 to 8 weeks later
+    const signups = new Map(), back = new Map();
+    chosen.forEach(u => { if (u.signup_week >= '2025-07-07') signups.set(u.signup_week, (signups.get(u.signup_week) || 0) + 1); });
+    visits.forEach(v => {
+      const week = chosen.get(v.user_id).signup_week, later = (day(v.week) - day(week)) / 604800000;
+      if (!signups.has(week) || later < 1 || later > 8) return;
+      const key = week + '/' + later;
+      if (!back.has(key)) back.set(key, new Set());
+      back.get(key).add(v.user_id);
+    });
+    const shares = new Map([...back].map(([key, people]) => [key, people.size / signups.get(key.split('/')[0])]));
+    const low = Math.min(...shares.values()), high = Math.max(...shares.values()), table = $('retention');
+    table.replaceChildren();
+    const head = html('tr', html('thead', table)), body = html('tbody', table);
+    ['Signup week', 1, 2, 3, 4, 5, 6, 7, 8].forEach(c => html('th', head, c));
+    [...signups.keys()].sort().forEach(week => {
+      if (![1, 2, 3, 4, 5, 6, 7, 8].some(n => shares.has(week + '/' + n))) return;
+      const line = html('tr', body);
+      html('td', line, dayLabel(week));
+      for (let n = 1; n <= 8; n++) {
+        const share = shares.get(week + '/' + n), cell = html('td', line, share == null ? '' : percent(0)(share));
+        if (share != null) { const t = high > low ? (share - low) / (high - low) : 1; cell.style.background = 'rgb(' + [138, 180, 232].map(c => Math.round(255 + (c - 255) * t)).join(',') + ')'; }
+      }
+    });
+  }
+
+  const pickLanguage = slicer('language', languages, () => drawReviews());
+  const pickDevice = slicer('device', devices, () => drawUsers());
+  slicer('country', countries, () => drawUsers());
+  tabs(() => { drawReviews(); drawUsers(); });
+});
+</script>
+</body>
+</html>
