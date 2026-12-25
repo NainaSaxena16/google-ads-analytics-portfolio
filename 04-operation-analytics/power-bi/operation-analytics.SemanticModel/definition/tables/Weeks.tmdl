@@ -1,0 +1,21 @@
+table Weeks
+
+	column week
+		dataType: dateTime
+		formatString: d mmm
+		summarizeBy: none
+		sourceColumn: week
+
+	column period
+		dataType: string
+		summarizeBy: none
+		sourceColumn: period
+
+	partition Weeks = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(List.Transform(List.Dates(#date(2025, 7, 7), 17, #duration(7, 0, 0, 0)), each {_, if _ >= #date(2025, 10, 6) then "4 weeks after" else if _ >= #date(2025, 9, 8) then "4 weeks before" else "earlier"}), {"week", "period"}),
+				    Typed = Table.TransformColumnTypes(Source, {{"week", type date}, {"period", type text}}, "en-US")
+				in
+				    Typed

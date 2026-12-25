@@ -1,0 +1,15 @@
+relationship link_1
+	fromColumn: UserWeeks.user_id
+	toColumn: Users.user_id
+
+relationship link_2
+	fromColumn: Emails.user_id
+	toColumn: Users.user_id
+
+relationship link_3
+	fromColumn: UserWeeks.week
+	toColumn: Weeks.week
+
+relationship link_4
+	fromColumn: Emails.week
+	toColumn: Weeks.week
