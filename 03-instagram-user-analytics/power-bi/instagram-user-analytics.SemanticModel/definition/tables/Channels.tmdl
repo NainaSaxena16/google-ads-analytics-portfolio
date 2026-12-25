@@ -1,0 +1,15 @@
+table Channels
+
+	column channel
+		dataType: string
+		summarizeBy: none
+		sourceColumn: channel
+
+	partition Channels = m
+		mode: import
+		source =
+				let
+				    Source = #table({"channel"}, {{"Friend referral"}, {"Influencer"}, {"Organic search"}, {"Paid social ads"}}),
+				    Typed = Table.TransformColumnTypes(Source, {{"channel", type text}}, "en-US")
+				in
+				    Typed

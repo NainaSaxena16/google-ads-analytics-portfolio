@@ -1,0 +1,33 @@
+table Dates
+
+	column date
+		dataType: dateTime
+		formatString: d mmm yyyy
+		summarizeBy: none
+		sourceColumn: date
+
+	column month
+		dataType: dateTime
+		formatString: mmm yyyy
+		summarizeBy: none
+		sourceColumn: month
+
+	column weekday
+		dataType: string
+		summarizeBy: none
+		sourceColumn: weekday
+		sortByColumn: weekday_no
+
+	column weekday_no
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: weekday_no
+
+	partition Dates = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(List.Transform(List.Dates(#date(2025, 1, 1), 365, #duration(1, 0, 0, 0)), each {_, Date.StartOfMonth(_), Date.DayOfWeekName(_, "en-US"), Date.DayOfWeek(_, Day.Monday) + 1}), {"date", "month", "weekday", "weekday_no"}),
+				    Typed = Table.TransformColumnTypes(Source, {{"date", type date}, {"month", type date}, {"weekday", type text}, {"weekday_no", Int64.Type}}, "en-US")
+				in
+				    Typed

@@ -1,0 +1,23 @@
+relationship link_1
+	fromColumn: Users.channel
+	toColumn: Channels.channel
+
+relationship link_2
+	fromColumn: Users.joined
+	toColumn: Dates.date
+
+relationship link_3
+	fromColumn: Photos.user_id
+	toColumn: Users.user_id
+
+relationship link_4
+	fromColumn: PhotoTags.photo_id
+	toColumn: Photos.photo_id
+
+relationship link_5
+	fromColumn: AdSpend.channel
+	toColumn: Channels.channel
+
+relationship link_6
+	fromColumn: AdSpend.month
+	toColumn: Dates.date

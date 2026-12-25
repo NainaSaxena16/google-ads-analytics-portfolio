@@ -1,0 +1,35 @@
+table AdSpend
+
+	measure 'Ad cost (INR)' = SUM(AdSpend[spend_inr])
+		formatString: #,##0
+
+	measure 'Cost per signup' = DIVIDE([Ad cost (INR)], [People])
+		formatString: #,##0
+
+	measure 'Cost per person who posts' = DIVIDE([Ad cost (INR)], [People who post])
+		formatString: #,##0
+
+	column month
+		dataType: dateTime
+		formatString: d mmm yyyy
+		summarizeBy: none
+		sourceColumn: month
+
+	column channel
+		dataType: string
+		summarizeBy: none
+		sourceColumn: channel
+
+	column spend_inr
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: spend_inr
+
+	partition AdSpend = m
+		mode: import
+		source =
+				let
+				    Source = Table.PromoteHeaders(Csv.Document(Binary.Decompress(Binary.FromText("ZdJLasMwEIDhfU/hAyigeUmjI3TXGwRjO9jgKiVu798s5DAZgXcfPyNZ832vv2uY1rHWZQ/Hz1Ln61YfHxhRLhGeX/ist/1vqdPyCISYLX2N2zwc92kb92Gcj0BKpTn6lIQs+RSVuTn5lBEsdVMTnM4uxYxkqZta9HTxKWi25FMmOD25lDEnS10a9fTs71reqUslSXP1B2ZgSz5N+EqLP7CCWur+cJGWQuzSTJZ8KhHaSoDfJi6Elrq7vlYC/DaJoFrqpqbn4/wD", BinaryEncoding.Base64), Compression.Deflate), [Delimiter = ",", Encoding = 65001])),
+				    Typed = Table.TransformColumnTypes(Source, {{"month", type date}, {"channel", type text}, {"spend_inr", Int64.Type}}, "en-US")
+				in
+				    Typed
