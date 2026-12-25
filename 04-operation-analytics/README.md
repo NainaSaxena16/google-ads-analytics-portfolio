@@ -4,6 +4,8 @@ Two cases where a number suddenly gets worse and someone has to find out why. In
 
 > **All data is synthetic.** A script invents every person and number. The questions come from a public course case study. Nothing comes from any employer or client.
 
+**[Open the live dashboard](https://nainasaxena16.github.io/google-ads-analytics-portfolio/04-operation-analytics/dashboard/)** in the browser. It is the web version of the Power BI report, with the same data and measures, and needs no sign-in.
+
 ![Power BI: the review team](power-bi-1-reviews.jpg)
 
 ![Power BI: weekly users](power-bi-2-weekly-users.jpg)
@@ -37,6 +39,7 @@ A new Android version went out on 6 October. The drop starts that week, only on 
 |---|---|
 | [excel/operation-analytics.xlsx](excel/operation-analytics.xlsx) | Dashboard with a device filter, the answers as formulas, a retention table, and a pivot table with a slicer. Needs Excel 2021 or Microsoft 365 |
 | [power-bi/operation-analytics.pbix](power-bi/operation-analytics.pbix) | Two report pages, a data model with five tables, and DAX measures. Opens in the free Power BI Desktop |
+| [dashboard/](dashboard) | The live dashboard: HTML and JavaScript that reads the files in `report-data/` |
 | [sql/](sql) | Every query. The answers are in [results/](results) |
 
 The folder `power-bi/` also holds the same report as a text project (`.pbip`), so the model and the measures can be read on GitHub.
