@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instagram user analytics: live dashboard</title>
+<meta name="description" content="Which channel brings people who really use a photo app, which hashtags work, and how many likes are real.">
+<meta property="og:title" content="Instagram user analytics: live dashboard">
+<meta property="og:description" content="Which channel brings people who really use a photo app, which hashtags work, and how many likes are real.">
+<meta property="og:image" content="https://nainasaxena16.github.io/google-ads-analytics-portfolio/03-instagram-user-analytics/power-bi-1-channels.jpg">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav role="tablist" aria-label="Report pages">
+  <button role="tab" data-page="channels">Who joins and who posts</button>
+  <button role="tab" data-page="hashtags">Hashtags and bots</button>
+</nav>
+<p id="loading">Loading the data…</p>
+
+<section id="channels" role="tabpanel">
+  <header>
+    <div><h1>Paid social ads bring cheap signups, but fewer than half ever post</h1>
+    <p>Synthetic data for a photo app, January to December 2025. Bots are not counted as people.</p></div>
+    <label>Channel <select id="channel1"></select></label>
+  </header>
+  <div class="cards" id="cards1"></div>
+  <div class="grid2">
+    <div class="panel"><h2>People who posted at least once, by channel</h2><div class="chart" id="posted"></div></div>
+    <div class="panel"><h2>A cheap signup is not a cheap user (INR)</h2><div class="chart" id="cost"></div></div>
+    <div class="panel"><h2>Best days for an ad: signups by weekday</h2><div class="chart" id="weekday"></div></div>
+    <div class="panel"><h2>New people per month</h2><div class="chart" id="month"></div></div>
+  </div>
+</section>
+
+<section id="hashtags" role="tabpanel" hidden>
+  <header>
+    <div><h1>The most used hashtags get the fewest likes, and 18 bots make 40% of all likes</h1>
+    <p>Likes per photo count likes from people only, unless the title says otherwise.</p></div>
+    <label>Channel <select id="channel2"></select></label>
+  </header>
+  <div class="grid2">
+    <div class="panel"><h2>Likes per photo by hashtag</h2><div class="chart tall" id="tags"></div></div>
+    <div class="stack">
+      <div class="panel"><h2>Often used (right) is not the same as liked (up)</h2><div class="chart" style="height:290px" id="scatter"></div></div>
+      <div class="cards" id="cards2"></div>
+      <div class="panel"><h2>Accounts that behave like bots</h2><div class="scroll" tabindex="0"><table id="bots"></table></div></div>
+    </div>
+  </div>
+</section>
+
+<footer>Pick a channel, or click a channel bar to filter. This is the web version of the Power BI report, with the same data and the same measures.
+<a href="../power-bi/instagram-user-analytics.pbix">Power BI file</a> · <a href="https://github.com/NainaSaxena16/google-ads-analytics-portfolio/tree/main/03-instagram-user-analytics">SQL, Excel and notes on GitHub</a></footer>
+</main>
+<script src="charts.js"></script>
+<script>
+start(async () => {
+  const [users, photos, photoTags, spend] = await Promise.all(['users', 'photos', 'photo_tags', 'ad_spend'].map(loadCsv));
+  const channels = ['Friend referral', 'Influencer', 'Organic search', 'Paid social ads'];
+  const days = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+  const months = [...Array(12).keys()].map(m => '2025-' + String(m + 1).padStart(2, '0'));
+  const channelOf = new Map(users.map(u => [u.user_id, u.channel]));
+  const photoOf = new Map(photos.map(p => [p.photo_id, p]));
+
+  function measures(channel) {
+    const inside = value => channel === 'All' || value === channel;
+    const people = users.filter(u => !u.is_bot && inside(u.channel)), bots = users.filter(u => u.is_bot && inside(u.channel));
+    const shots = photos.filter(p => inside(channelOf.get(p.user_id)));
+    const cost = spend.filter(s => inside(s.channel));
+    return { people, bots, shots, cost, posters: people.filter(u => u.photos > 0) };
+  }
+
+  function drawChannels() {
+    const channel = $('channel1').value, all = measures(channel);
+    cards('cards1', [
+      ['People', whole(all.people.length)],
+      ['Posted at least once', percent(1)(divide(all.posters.length, all.people.length))],
+      ['Photos per person', fixed(2)(divide(all.shots.length, all.people.length))],
+      ['Likes per photo', fixed(1)(divide(sum(all.shots, 'likes_people'), all.shots.length))],
+      ['Ad cost (INR)', all.cost.length ? whole(sum(all.cost, 'spend_inr')) : '–']
+    ]);
+    const parts = channels.filter(c => channel === 'All' || c === channel).map(c => ({ label: c, ...measures(c) }));
+    barChart('posted', parts.map(p => ({ label: p.label, values: [divide(p.posters.length, p.people.length)] })).sort((a, b) => b.values[0] - a.values[0]),
+      [{ name: 'Posted at least once', color: BLUE }], percent(1), pick1);
+    const paid = parts.filter(p => p.cost.length);
+    if (paid.length) columnChart('cost', paid.map(p => { const c = sum(p.cost, 'spend_inr'); return { label: p.label, values: [divide(c, p.people.length), divide(c, p.posters.length)] }; }),
+      [{ name: 'Cost per signup', color: GREY }, { name: 'Cost per person who posts', color: BLUE }], whole, pick1);
+    else chart('cost', box => html('p', box, 'This channel has no ad cost.'));
+    columnChart('weekday', days.map((d, i) => ({ label: d, values: [all.people.filter(u => (day(u.joined).getUTCDay() + 6) % 7 === i).length] })), [{ name: 'People', color: BLUE }], whole);
+    columnChart('month', months.map(m => ({ label: day(m + '-01').toLocaleDateString('en-US', { month: 'short', timeZone: 'UTC' }) + ' 2025', values: [all.people.filter(u => u.joined.startsWith(m)).length] })), [{ name: 'People', color: BLUE }], whole);
+  }
+
+  function drawHashtags() {
+    const all = measures($('channel2').value), kept = new Set(all.shots.map(p => p.photo_id)), tags = new Map();
+    photoTags.forEach(t => {
+      if (!kept.has(t.photo_id)) return;
+      const total = tags.get(t.tag_name) || { photos: 0, likes: 0 };
+      total.photos++; total.likes += photoOf.get(t.photo_id).likes_people;
+      tags.set(t.tag_name, total);
+    });
+    const list = [...tags].map(([label, t]) => ({ label, x: t.photos, y: t.likes / t.photos })).sort((a, b) => b.y - a.y);
+    barChart('tags', list.map(t => ({ label: t.label, values: [t.y] })), [{ name: 'Likes per photo', color: BLUE }], fixed(1));
+    scatterChart('scatter', list, 'Photos with the hashtag', 'Likes per photo by hashtag', whole, fixed(1));
+    const human = sum(all.shots, 'likes_people'), fake = sum(all.shots, 'likes_bots');
+    cards('cards2', [
+      ['Bot accounts', whole(all.bots.length)],
+      ['Share of likes made by bots', percent(1)(divide(fake, human + fake))],
+      ['Likes per photo with bots', fixed(1)(divide(human + fake, all.shots.length))]
+    ]);
+    const table = $('bots');
+    table.replaceChildren();
+    const row = (part, cells, tag) => { const line = html('tr', part); cells.forEach(c => html(tag, line, c)); };
+    row(html('thead', table), ['Username', 'Joined', 'Photos', 'Comments', 'Likes from the bot'], 'th');
+    const body = html('tbody', table);
+    all.bots.sort((a, b) => b.likes_given - a.likes_given).forEach(u => row(body, [u.username, dayLabel(u.joined) + ' ' + u.joined.slice(0, 4), u.photos, u.comments, whole(u.likes_given)], 'td'));
+    row(html('tfoot', table), ['Total', '', '', '', whole(sum(all.bots, 'likes_given'))], 'td');
+  }
+
+  const pick1 = slicer('channel1', channels, () => drawChannels());
+  slicer('channel2', channels, drawHashtags);
+  tabs(() => { drawChannels(); drawHashtags(); });
+});
+</script>
+</body>
+</html>
