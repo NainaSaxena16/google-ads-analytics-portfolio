@@ -2,7 +2,7 @@
 
 Upload one report from Google Ads. CampaignLens checks every campaign in every account, says what to change and why, and makes the PDFs in one place.
 
-**Open it:** download this folder and open `index.html` in a browser. There is nothing to install and no sign-in.
+**[Open the live tool](https://nainasaxena16.github.io/google-ads-analytics-portfolio/02-campaign-lens/)**, or download this folder and open `index.html` in a browser. There is nothing to install and no sign-in.
 
 **All data here is synthetic.** Every account and number is invented. This is an independent project, not made by Google.
 
