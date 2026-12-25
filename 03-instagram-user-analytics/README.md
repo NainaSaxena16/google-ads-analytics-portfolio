@@ -4,6 +4,8 @@ A photo app spends money to get new users. Which channel brings people who reall
 
 > **All data is synthetic.** A script invents every user, photo and number. The table design follows a well-known course database (`ig_clone`). Nothing comes from Instagram or from any employer or client.
 
+**[Open the live dashboard](https://nainasaxena16.github.io/google-ads-analytics-portfolio/03-instagram-user-analytics/dashboard/)** in the browser. It is the web version of the Power BI report, with the same data and measures, and needs no sign-in.
+
 ![Power BI: channels](power-bi-1-channels.jpg)
 
 ![Power BI: hashtags and bots](power-bi-2-hashtags-and-bots.jpg)
@@ -22,6 +24,7 @@ A photo app spends money to get new users. Which channel brings people who reall
 |---|---|
 | [excel/instagram-user-analytics.xlsx](excel/instagram-user-analytics.xlsx) | Dashboard with a channel filter, the answers as formulas, and a pivot table with a slicer. Needs Excel 2021 or Microsoft 365 |
 | [power-bi/instagram-user-analytics.pbix](power-bi/instagram-user-analytics.pbix) | Two report pages, a data model with six tables, and DAX measures. Opens in the free Power BI Desktop |
+| [dashboard/](dashboard) | The live dashboard: HTML and JavaScript that reads the files in `report-data/` |
 | [sql/](sql) | Every query. The answers are in [results/](results) |
 
 The folder `power-bi/` also holds the same report as a text project (`.pbip`), so the model and the measures can be read on GitHub.
